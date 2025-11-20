@@ -1,0 +1,95 @@
+const fs = require('fs');
+const path = require('path');
+const mysql = require('mysql2/promise');
+
+// 创建数据库连接池
+const pool = mysql.createPool({
+  host: '121.41.43.77',
+  port: 3307,
+  user: 'root',
+  password: '123456',
+  database: 'cxsj_0628_for_build',
+  waitForConnections: true,
+  connectionLimit: 10,
+  queueLimit: 0
+});
+
+// 从文件中获取正确答案
+const getCorrectAnswerFromFile = (questionPath) => {
+  try {
+    // 首先尝试从answer.txt文件中读取答案
+    const answerPath = path.join(__dirname, questionPath, 'answer.txt');
+    if (fs.existsSync(answerPath)) {
+      const answer = fs.readFileSync(answerPath, 'utf8').trim();
+      return answer;
+    }
+    
+    // 如果answer.txt不存在，尝试从metadata.json文件中读取答案
+    const metadataPath = path.join(__dirname, questionPath, 'metadata.json');
+    if (fs.existsSync(metadataPath)) {
+      const metadata = JSON.parse(fs.readFileSync(metadataPath, 'utf8'));
+      if (metadata.correct_answer) {
+        return metadata.correct_answer;
+      }
+    }
+    
+    // 如果都没有找到，返回默认答案A
+    return 'A';
+  } catch (error) {
+    console.error('Error reading correct answer:', error);
+    return 'A'; // 默认返回A
+  }
+};
+
+// 从数据库中获取LaTeX题目的正确答案
+const getCorrectAnswerFromDB = async (questionId) => {
+  try {
+    const [rows] = await pool.query('SELECT correct_answer FROM latex_questions WHERE id = ?', [questionId]);
+    if (rows.length === 0) {
+      return 'A'; // 默认返回A
+    }
+    return rows[0].correct_answer;
+  } catch (error) {
+    console.error('Error fetching correct answer from DB:', error);
+    return 'A'; // 默认返回A
+  }
+};
+
+// 主函数
+async function main() {
+  // 获取命令行参数
+  const args = process.argv.slice(2);
+  
+  if (args.length === 0) {
+    console.log('用法: node printAnswer.js [questionPath] 或 node printAnswer.js --latex [questionId]');
+    process.exit(1);
+  }
+  
+  let correctAnswer;
+  
+  if (args[0] === '--latex') {
+    // LaTeX题目
+    if (args.length < 2) {
+      console.log('错误: 缺少LaTeX题目ID');
+      process.exit(1);
+    }
+    const questionId = args[1];
+    correctAnswer = await getCorrectAnswerFromDB(questionId);
+  } else {
+    // 图片题目
+    const questionPath = args[0];
+    correctAnswer = getCorrectAnswerFromFile(questionPath);
+  }
+  
+  // 打印正确答案
+  console.log('正确答案:', correctAnswer);
+  
+  // 关闭数据库连接池
+  await pool.end();
+}
+
+// 运行主函数
+main().catch(error => {
+  console.error('发生错误:', error);
+  process.exit(1);
+});

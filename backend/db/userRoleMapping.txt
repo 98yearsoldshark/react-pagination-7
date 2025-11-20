@@ -1,0 +1,182 @@
+/**
+ * 用户角色映射模块 - 用于关联教师端和学生端的账号
+ */
+const mysql = require('mysql2/promise');
+
+// 创建数据库连接池
+const pool = mysql.createPool({
+  host: '121.41.43.77',
+  port: 3307,
+  user: 'root',
+  password: '123456',
+  database: 'cxsj_0628_for_build',
+  waitForConnections: true,
+  connectionLimit: 10,
+  queueLimit: 0
+});
+
+// 初始化用户角色映射表
+async function initUserRoleMappingTable() {
+  try {
+    // 创建用户角色映射表
+    await pool.execute(`
+      CREATE TABLE IF NOT EXISTS user_role_mapping (
+        id INT PRIMARY KEY AUTO_INCREMENT,
+        teacher_user_id INT NOT NULL,
+        student_user_id INT NOT NULL,
+        role ENUM('admin', 'teacher', 'assistant', 'student') NOT NULL DEFAULT 'student',
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+        updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+        UNIQUE KEY(teacher_user_id),
+        UNIQUE KEY(student_user_id)
+      )
+    `);
+    
+    console.log('用户角色映射表初始化成功');
+    return true;
+  } catch (error) {
+    console.error('初始化用户角色映射表失败:', error);
+    return false;
+  }
+}
+
+// 创建用户角色映射
+async function createUserRoleMapping(teacherUserId, studentUserId, role) {
+  try {
+    await pool.execute(
+      'INSERT INTO user_role_mapping (teacher_user_id, student_user_id, role) VALUES (?, ?, ?)',
+      [teacherUserId, studentUserId, role]
+    );
+    return true;
+  } catch (error) {
+    console.error('创建用户角色映射失败:', error);
+    return false;
+  }
+}
+
+// 根据教师端用户ID获取学生端用户ID
+async function getStudentUserIdByTeacherUserId(teacherUserId) {
+  try {
+    const [rows] = await pool.execute(
+      'SELECT student_user_id, role FROM user_role_mapping WHERE teacher_user_id = ?',
+      [teacherUserId]
+    );
+    
+    if (rows.length === 0) {
+      return null;
+    }
+    
+    return {
+      studentUserId: rows[0].student_user_id,
+      role: rows[0].role
+    };
+  } catch (error) {
+    console.error('获取学生端用户ID失败:', error);
+    return null;
+  }
+}
+
+// 根据学生端用户ID获取教师端用户ID
+async function getTeacherUserIdByStudentUserId(studentUserId) {
+  try {
+    const [rows] = await pool.execute(
+      'SELECT teacher_user_id, role FROM user_role_mapping WHERE student_user_id = ?',
+      [studentUserId]
+    );
+    
+    if (rows.length === 0) {
+      return null;
+    }
+    
+    return {
+      teacherUserId: rows[0].teacher_user_id,
+      role: rows[0].role
+    };
+  } catch (error) {
+    console.error('获取教师端用户ID失败:', error);
+    return null;
+  }
+}
+
+// 更新用户角色
+async function updateUserRole(teacherUserId, role) {
+  try {
+    await pool.execute(
+      'UPDATE user_role_mapping SET role = ? WHERE teacher_user_id = ?',
+      [role, teacherUserId]
+    );
+    return true;
+  } catch (error) {
+    console.error('更新用户角色失败:', error);
+    return false;
+  }
+}
+
+// 添加用户角色（不覆盖现有角色）
+async function addUserRole(teacherUserId, role) {
+  try {
+    // 首先检查用户是否已有该角色
+    const [rows] = await pool.execute(
+      'SELECT role FROM user_role_mapping WHERE teacher_user_id = ?',
+      [teacherUserId]
+    );
+    
+    if (rows.length === 0) {
+      // 如果没有任何角色记录，则创建一个新记录
+      return false; // 需要先创建映射关系
+    }
+    
+    // 用户已有角色记录，不需要更新
+    // 在community_user_roles表中，一个用户可以有多个角色记录
+    // 这里不做任何更改，因为角色分配是在roleRoutes.js中处理的
+    return true;
+  } catch (error) {
+    console.error('添加用户角色失败:', error);
+    return false;
+  }
+}
+
+// 检查用户是否有特定角色
+async function checkUserRole(studentUserId, role) {
+  try {
+    const [rows] = await pool.execute(
+      'SELECT 1 FROM user_role_mapping WHERE student_user_id = ? AND role = ?',
+      [studentUserId, role]
+    );
+    
+    return rows.length > 0;
+  } catch (error) {
+    console.error('检查用户角色失败:', error);
+    return false;
+  }
+}
+
+// 获取所有特定角色的用户
+async function getUsersByRole(role) {
+  try {
+    const [rows] = await pool.execute(
+      `SELECT m.*, t.name as teacher_name, t.email as teacher_email, s.name as student_name, s.email as student_email
+       FROM user_role_mapping m
+       JOIN teachers t ON m.teacher_user_id = t.id
+       JOIN users s ON m.student_user_id = s.id
+       WHERE m.role = ?`,
+      [role]
+    );
+    
+    return rows;
+  } catch (error) {
+    console.error(`获取${role}角色用户失败:`, error);
+    return [];
+  }
+}
+
+module.exports = {
+  initUserRoleMappingTable,
+  createUserRoleMapping,
+  getStudentUserIdByTeacherUserId,
+  getTeacherUserIdByStudentUserId,
+  updateUserRole,
+  addUserRole,
+  checkUserRole,
+  getUsersByRole
+};

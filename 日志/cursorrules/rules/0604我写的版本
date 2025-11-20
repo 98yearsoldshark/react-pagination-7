@@ -1,0 +1,138 @@
+# Cursor 前端项目开发规则文档，前端代码需要遵守，后端代码不需要遵守
+
+本规则文档用于指导使用 Cursor 编辑器在大型 React + TypeScript + Java 项目中的开发规范，提升团队协作效率、代码结构一致性和可维护性。
+- 尽量不要使用终端命令
+
+## 组件结构规则
+
+### 1. 单组件目录结构（中大型组件）
+* 每个中大型组件必须位于独立文件夹中：
+中大型组件的专属组件放在自己的目录下
+  ```
+  └── Button/
+      ├── index.tsx
+      ├── pages
+      ├── hooks
+      ├── styles
+      ├── types.ts
+      ...
+  ```
+
+### 2. 小型组件优化策略（灵活）
+* 小型组件可写为一个 `tsx` 文件（包含样式、类型、逻辑）并可合并 UI 设计：
+  ```
+  src/components/Tag.tsx
+  ```
+* 后期若变复杂，代码超过1000行，可快捷转换为独立目录组件。
+* Before:
+   └── Tag.tsx
+
+  After:
+src/pages/[PageName]/├── index.tsx
+            ├── Tag.module.css
+            ├── types .ts
+            ...
+
+### 3. Page-Level Components（页面组件）
+* 适用场景：负责路由展示的中大型组件。
+* 结构：
+
+  `src/pages/[PageName]/ 
+            ├── index.tsx 
+            ├── hooks.ts 
+            ├──   .module.css 
+            └── types.ts`
+
+## 样式模块化
+
+* 允许全局样式引用，但是要减少，避免样式污染。
+* 推荐结构
+
+  └── Button/ 
+        ├── index.tsx
+        ├─Button.module.css
+
+## 模块化目录
+
+* 每个业务功能（如 `auth`, `posts`, `user`）使用专属目录结构：
+
+  ```
+  src/
+    └── pages/
+        ├── auth/
+        │   ├── hooks/
+        │   ├── reducers/
+        │   ├── components/     // 功能组件
+        │   └── ui/             // 设计组件，仅包含视觉层结构，不含业务逻辑
+  ```
+
+* 小模块的 UI 可合并在组件 `tsx` 文件中（如 Button.tsx 中包含样式与 UI 结构）
+
+* 中大型模块建议将设计组件与逻辑组件分离：
+
+  * 功能逻辑 → `components/`
+  * 纯视觉展示 → `ui/`
+
+* **共享资源**：通用工具、样式可放在 `src/shared/` 或 `src/utils/` 等目录，避免重复代码。
+
+###  Design vs Logic Ownership（设计与逻辑职责分离）
+
+* **设计师协作区域**：`ui/`（视觉优先，组件草图）
+
+## UI 组件隔离（设计职责分离）
+
+
+* 模块内：
+
+  ```
+  src/
+    └── pages/
+        └── posts/
+            └── ui/
+                └── Card.tsx
+  ```
+* 尽量避免 UI 层包含业务逻辑，降低职责耦合。
+
+## 🔁 重复组件名检测
+
+* 启用组件名重复检测：
+  * 如：`CardList`, `ListCard`, `ListItemCard` 应提示合并可能。
+  * 降低冗余开发成本。
+
+
+## 🤖 Auto-generated 注释识别
+
+* 自动生成代码必须附带注释标记
+
+## 📄 文档生成提醒（非强制）
+
+* 推荐写组件 `README.md` 或 JSDoc 注释。
+* 对于频繁变化组件或小组件可跳过文档，仅注释关键代码。
+* 避免自动生成冗长文档导致误导。
+
+## 🏷 命名规范
+
+* 组件命名：PascalCase（如 `LoginForm`）
+* Hooks 命名：use 开头（如 `useAuth`）
+* 类型命名：
+
+  * 接口：`IProps`, `IUser`
+  * 类型别名：`TStatus`, `TUserRole`
+
+## 跨层依赖检测
+
+* 禁止 UI 层调用 Feature 层（如 hooks / reducer）
+* 启用跨层导入路径扫描：推荐工具 `madge`, `import-linter`
+
+## 补充自动化建议
+
+* 初始化模板自动生成：每个 Feature 自动包含 `hooks/`, `reducers/`, `components/`, `ui/` 子目录
+* 支持小组件向中型组件结构自动转换工具
+
+## 后续拓展方向
+
+* 自动文档readme摘要提取（保留用途与 API），尽量简洁
+* 生成 PR 检查规则，如：命名统一性、冗余组件、文档缺失提示
+
+
+### 此文档为编程助手和开发者共同参考模板，开发中可灵活扩展和调整规则，建议结合团队约定和实际情况落地实施。

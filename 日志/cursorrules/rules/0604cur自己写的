@@ -1,0 +1,226 @@
+# Cursor 前端项目开发规则文档
+
+本规则文档用于指导使用 React + TypeScript 进行前端开发，提升团队协作效率、代码结构一致性和可维护性。
+- 尽量不要使用终端命令
+
+## 项目结构规则
+
+### 1. 顶层目录结构
+```
+src/
+├── assets/         # 静态资源
+├── components/     # 共享组件
+├── hooks/          # 自定义Hooks
+├── pages/          # 页面组件
+├── services/       # API服务
+├── store/          # 状态管理
+├── styles/         # 全局样式
+├── types/          # TypeScript类型定义
+├── utils/          # 工具函数
+├── App.tsx         # 应用入口组件
+└── main.tsx        # 应用渲染入口
+```
+
+### 2. 特性模块化
+* 每个业务功能（如 `auth`, `exams`, `classes`）使用专属目录结构：
+```
+src/
+└── features/
+    └── auth/
+        ├── components/    # 功能组件
+        ├── hooks/         # 功能相关钩子
+        ├── services/      # API服务
+        ├── store/         # 状态管理
+        ├── types/         # 类型定义
+        └── utils/         # 工具函数
+```
+
+## 组件设计规则
+
+### 1. 组件分类
+* **展示组件**：纯UI，无业务逻辑
+* **容器组件**：包含业务逻辑，状态管理
+* **页面组件**：路由级别组件，组合多个容器和展示组件
+* **没有要求的话，尽量不编写测试文件**
+
+### 2. 组件目录结构
+* 中大型组件使用目录结构：
+```
+└── Button/
+    ├── index.tsx          # 主组件
+    ├── Button.module.css  # 样式
+    ├── types.ts           # 类型定义
+    ├── hooks.ts           # 组件相关钩子
+    └── __tests__/         # 测试文件
+```
+
+* 小型组件可使用单文件：
+```
+src/components/Tag.tsx
+```
+
+### 3. 组件命名规范
+* 组件文件和目录：PascalCase（如 `Button/`, `LoginForm.tsx`）
+* 组件样式文件：`ComponentName.module.css`
+* 组件测试文件：`ComponentName.test.tsx`
+
+## 状态管理规则
+
+### 1. 状态分层
+* **本地状态**：使用 `useState` 或 `useReducer`
+* **共享状态**：使用 Context API 或 Redux
+* **服务器状态**：使用 React Query 或 SWR
+
+### 2. Context设计
+* 按功能域划分Context
+* 提供自定义Hook访问Context
+* 示例结构：
+```
+└── auth/
+    ├── AuthContext.tsx
+    ├── AuthProvider.tsx
+    └── useAuth.ts
+```
+
+### 3. 状态更新原则
+* 保持状态不可变性
+* 避免深层嵌套状态
+* 规范化复杂状态
+
+## 样式规则
+
+### 1. CSS模块化
+* 使用CSS Modules隔离样式
+* 文件命名：`ComponentName.module.css`
+* 类名使用camelCase或kebab-case
+
+### 2. 主题和变量
+* 全局变量放在`:root`选择器中
+* 使用CSS变量实现主题切换
+* 响应式断点统一管理
+
+### 3. 样式最佳实践
+* 避免内联样式
+* 避免!important
+* 组件样式与全局样式分离
+
+## TypeScript规范
+
+### 1. 类型定义
+* 接口命名：`IComponentProps`, `IUser`
+* 类型别名命名：`TStatus`, `TUserRole`
+* 枚举命名：`EButtonSize`, `EUserRole`
+
+### 2. 类型文件组织
+* 共享类型定义放在`src/types/`
+* 组件专用类型放在组件目录下`types.ts`
+* 特性模块类型放在特性目录下`types/`
+
+### 3. 类型最佳实践
+* 避免使用`any`
+* 函数参数和返回值明确类型
+* 使用泛型增强代码复用性
+
+## API服务规则
+
+### 1. API服务结构
+* 按功能域划分服务
+* 使用统一的请求客户端
+* 处理错误和加载状态
+
+### 2. 服务文件组织
+```
+└── services/
+    ├── api.ts            # 基础API客户端
+    ├── auth.service.ts   # 认证相关API
+    └── exams.service.ts  # 试卷相关API
+```
+
+### 3. API调用最佳实践
+* 使用自定义Hook封装API调用
+* 实现请求缓存和去重
+* 处理认证和授权
+
+## 路由规则
+
+### 1. 路由组织
+* 使用React Router
+* 集中管理路由配置
+* 实现路由守卫和权限控制
+
+### 2. 路由文件结构
+```
+└── routes/
+    ├── index.tsx        # 主路由配置
+    ├── AuthRoutes.tsx   # 认证相关路由
+    ├── PrivateRoutes.tsx # 需要认证的路由
+    └── guards/          # 路由守卫
+```
+
+## 测试规则
+
+### 1. 测试类型
+* 单元测试：组件、Hook、工具函数
+* 集成测试：多组件交互
+* 端到端测试：用户流程
+
+### 2. 测试工具
+* Jest + React Testing Library
+* Mock Service Worker（API模拟）
+* Cypress（端到端测试）
+
+### 3. 测试最佳实践
+* 测试用户行为而非实现细节
+* 使用测试数据工厂生成测试数据
+* 避免测试内部状态
+
+## 性能优化规则
+
+### 1. 渲染优化
+* 使用`React.memo`避免不必要渲染
+* 使用`useMemo`和`useCallback`缓存值和函数
+* 实现虚拟列表处理大数据集
+
+### 2. 代码分割
+* 按路由分割代码
+* 使用`React.lazy`和`Suspense`懒加载组件
+* 提取第三方库到单独chunk
+
+### 3. 资源优化
+* 图片使用WebP格式
+* 使用字体子集
+* 优化打包体积
+
+## 代码质量规则
+
+### 1. 代码风格
+* 使用ESLint和Prettier
+* 遵循团队约定的代码风格
+* 使用husky和lint-staged自动检查
+
+### 2. 代码审查
+* 代码审查检查项：
+  * 组件是否遵循单一职责原则
+  * 是否有性能问题
+  * 类型定义是否完善
+  * 错误处理是否完善
+  * 是否有安全问题
+
+### 3. 文档
+* 组件应有基本文档
+* 复杂逻辑应有注释
+* 公共API应有JSDoc注释
+
+## 辅助工具
+
+### 1. 开发工具
+* VS Code + 推荐扩展
+* React Developer Tools
+* Redux DevTools（如使用Redux）
+
+### 2. 调试技巧
+* 使用React DevTools分析组件树和性能
+* 使用Chrome DevTools分析网络和性能
+* 使用错误边界捕获组件错误
+
+此文档作为前端开发团队的共同参考标准，可根据项目实际情况进行调整和扩展。

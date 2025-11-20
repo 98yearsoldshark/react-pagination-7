@@ -1,0 +1,10 @@
+2025-05-12 12:04:04,729 INFO notifyConnectTimeout:100
+
+2025-05-12 12:04:04,731 INFO notifySocketTimeout:200
+
+2025-05-12 12:04:04,731 INFO isHealthCheck:true
+
+2025-05-12 12:04:04,731 INFO maxHealthCheckFailCount:12
+
+2025-05-12 12:04:04,731 INFO maxContent:10485760
+

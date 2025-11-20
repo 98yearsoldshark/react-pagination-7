@@ -1,0 +1,276 @@
+---
+description: 
+globs: *.yml,*.sql,*.xml,*.java
+alwaysApply: false
+---
+# Cursor 后端项目开发规则文档
+
+本规则文档用于指导在Java Spring Boot项目中的开发规范，提升代码质量、一致性和可维护性。**这些规则是指导性的，应根据具体项目需求灵活调整，而非严格遵循特定实现模式。**
+
+## 架构分层规则
+
+### 1. 标准四层架构
+* 每个功能模块必须遵循以下分层结构：
+  ```
+  └── module/
+      ├── controller/    # 处理HTTP请求和响应
+      ├── service/       # 业务逻辑实现
+      ├── repository/    # 数据访问层
+      └── model/         # 数据模型和实体类
+  ```
+
+### 2. 领域驱动设计（可选）
+* 复杂业务模块可考虑DDD架构，包含表示层、应用服务、领域模型和基础设施层：
+  ```
+  └── domain/
+      ├── controller/    # 表示层
+      ├── application/   # 应用服务
+      ├── domain/        # 领域模型和业务规则
+      │   ├── model/     
+      │   ├── service/   
+      │   └── repository/
+      └── infrastructure/ # 基础设施层
+  ```
+
+## 代码组织规则
+
+### 1. 包命名规范
+* 包命名必须遵循：`com.项目名.模块名.层名`
+* 示例：`com.eduplatform.exam.service`
+
+### 2. 类命名规范
+* 控制器：`XxxController`
+* 服务接口：`XxxService`
+* 服务实现：`XxxServiceImpl`
+* 数据访问：`XxxRepository`
+* 实体类：`Xxx`（无后缀）
+* 数据传输对象：`XxxDTO`
+* 请求对象：`XxxRequest`
+* 响应对象：`XxxResponse`
+
+## 代码质量规则
+
+### 1. 异常处理
+* 使用全局异常处理机制
+* 自定义业务异常继承`RuntimeException`
+* 不允许吞噬异常，必须记录日志或重新抛出
+* 建立统一的异常处理结构
+
+* 示例结构：
+  ```
+  └── exception/
+      ├── GlobalExceptionHandler.java
+      ├── BusinessException.java
+      └── ErrorResponse.java
+  ```
+
+### 2. 日志规范
+* 使用SLF4J + Logback
+* 日志级别正确使用：ERROR, WARN, INFO, DEBUG, TRACE
+* 敏感信息（密码、令牌等）不得记录日志
+* 关键业务操作必须记录INFO级别日志
+
+### 3. 事务管理
+* 服务层方法使用`@Transactional`注解
+* 明确指定事务传播行为和隔离级别
+* 只读操作标记为`readOnly=true`
+
+## API设计规则
+
+### 1. RESTful API规范
+* 资源命名使用复数名词：`/api/exams`而非`/api/exam`
+* HTTP方法正确使用：
+  * GET：查询
+  * POST：创建
+  * PUT：全量更新
+  * PATCH：部分更新
+  * DELETE：删除
+* 版本控制：`/api/v1/exams`
+
+### 2. 响应格式统一
+* 所有API响应使用统一格式：
+  ```json
+  {
+    "code": 200,
+    "message": "操作成功",
+    "data": { ... }
+  }
+  ```
+* 错误响应格式：
+  ```json
+  {
+    "code": 400,
+    "message": "请求参数错误",
+    "errors": [ ... ]
+  }
+  ```
+
+### 3. 参数验证
+* 使用Bean Validation（JSR 380）
+* 控制器参数必须添加`@Valid`或`@Validated`注解
+* 自定义验证注解放在`validation`包中
+
+## 安全规则
+
+### 1. 认证与授权
+* 使用Spring Security
+* JWT令牌存储在请求头`Authorization`
+* 角色和权限明确分离
+* 敏感操作需添加额外授权检查
+
+### 2. 数据安全
+* 敏感数据存储前加密
+* 密码使用BCrypt或PBKDF2算法哈希
+* API参数进行输入验证和转义，防止注入攻击
+* 实现CORS策略，限制跨域请求
+
+## 性能优化规则
+
+### 1. 数据库访问
+* 合理使用索引
+* 复杂查询使用分页
+* 大批量操作使用批处理
+* 考虑使用缓存减少数据库访问
+
+### 2. 并发处理
+* 避免使用同步块，优先使用并发集合
+* 长时间操作考虑异步处理
+* 使用线程池管理线程资源
+* 防止死锁和资源竞争
+
+## 测试规则
+
+### 1. 单元测试
+* 服务层和工具类必须有单元测试
+* 使用JUnit 5和Mockito
+* 测试覆盖率目标：80%以上
+* 测试类命名：`XxxTest`
+* 测试目录结构：
+  ```
+  └── src/
+      └── test/
+          └── java/
+              └── com/项目名/模块名/
+                  └── service/
+                      └── XxxServiceTest.java
+  ```
+* 测试方法命名规范：`方法名_条件_期望结果`
+  例如：`findUserById_UserExists_ReturnsUser`
+
+#### 1.1 单元测试最佳实践
+* **测试隔离**：每个测试应该独立运行，不依赖其他测试的状态
+* **AAA模式**：Arrange（准备）、Act（执行）、Assert（断言）
+* **测试边界条件**：包括正常情况、边界值和异常情况
+* **使用测试夹具**：使用`@BeforeEach`和`@AfterEach`设置和清理测试环境
+* **模拟外部依赖**：使用Mockito模拟依赖项
+
+
+### 2. 集成测试
+* 控制器层必须有集成测试
+* 使用`@SpringBootTest`或`@WebMvcTest`
+* 测试数据库使用H2内存数据库或TestContainers
+* 测试类命名：`XxxIntegrationTest`
+* 测试目录结构：
+  ```
+  └── src/
+      └── test/
+          └── java/
+              └── com/项目名/模块名/
+                  └── controller/
+                      └── XxxControllerIntegrationTest.java
+  ```
+
+#### 2.1 集成测试最佳实践
+* **使用测试配置**：创建专用的测试配置文件`application-test.yml`
+* **测试数据准备**：使用`@Sql`执行SQL脚本初始化测试数据
+* **API测试**：使用MockMvc或TestRestTemplate测试API接口
+* **事务回滚**：使用`@Transactional`确保测试后数据回滚
+* **测试安全**：测试授权和认证逻辑
+
+
+### 3. 测试数据库配置
+* **内存数据库**：使用H2内存数据库进行快速测试
+  ```yaml
+  spring:
+    datasource:
+      url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1
+      username: sa
+      password:
+      driver-class-name: org.h2.Driver
+  ```
+
+* **TestContainers**：使用Docker容器进行更真实的数据库测试
+  ```java
+  @SpringBootTest
+  @Testcontainers
+  class DatabaseIntegrationTest {
+      @Container
+      static MySQLContainer<?> mysql = new MySQLContainer<>("mysql:8.0");
+      
+      @DynamicPropertySource
+      static void registerProperties(DynamicPropertyRegistry registry) {
+          registry.add("spring.datasource.url", mysql::getJdbcUrl);
+          registry.add("spring.datasource.username", mysql::getUsername);
+          registry.add("spring.datasource.password", mysql::getPassword);
+      }
+      
+      @Test
+      void testDatabaseConnection() {
+          // 测试代码
+      }
+  }
+  ```
+
+### 4. 性能测试
+* 使用JMeter或Gatling进行负载测试
+* 关注API响应时间、吞吐量和错误率
+* 测试不同并发级别下的系统表现
+* 建立性能基准，监控性能变化
+
+### 5. 测试覆盖率监控
+* 使用JaCoCo生成测试覆盖率报告
+* 配置Maven插件：
+* 设置覆盖率阈值，确保代码质量
+
+## 文档规则
+
+### 1. API文档
+* 使用Swagger/OpenAPI记录API
+* 每个API必须有描述、参数说明和响应说明
+* 示例请求和响应必须提供
+
+### 2. 代码注释
+* 类和公共方法必须有Javadoc注释
+* 复杂逻辑必须有行内注释
+* TODO和FIXME必须包含说明和责任人
+
+## 部署与运维规则
+
+### 1. 配置管理
+* 不同环境配置分离：dev, test, prod
+* 敏感配置使用环境变量或配置服务
+* 配置变更需要记录和审核
+
+### 2. 监控与日志
+* 实现健康检查端点
+* 集成监控系统（如Prometheus+Grafana）
+* 关键指标：响应时间、错误率、JVM状态
+* 集中式日志收集和分析
+
+### 3. CI/CD
+* 提交前本地构建和测试
+* 主分支提交触发自动构建和测试
+* 发布版本使用语义化版本号
+* 部署过程自动化，支持回滚
+
+## 代码审查清单
+
+* 代码是否符合项目架构和设计模式
+* 是否有潜在的性能问题
+* 是否有安全漏洞
+* 异常处理是否完善
+* 日志记录是否充分
+* 测试是否覆盖关键路径
+* 文档是否更新
+
+此文档作为开发团队的共同参考标准，可根据项目实际情况进行调整和扩展。开发人员应根据具体需求选择最适合的实现方式，而不必严格遵循特定的代码模式。

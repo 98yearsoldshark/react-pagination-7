@@ -1,0 +1,560 @@
+2025-04-30 00:08:48,257 WARN clearHistoryConfig get scheduled
+
+2025-04-30 00:08:48,259 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 00:08:48,260 WARN clearConfigHistory, getBeforeStamp:2025-03-31 00:08:48.0, pageSize:1000
+
+2025-04-30 00:08:48,281 WARN history config cleaner successfully
+
+2025-04-30 00:08:48,308 INFO [capacityManagement] start correct usage
+
+2025-04-30 00:08:48,335 INFO [capacityManagement] end correct usage, cost: 0.027006875s
+
+2025-04-30 00:18:48,377 WARN clearHistoryConfig get scheduled
+
+2025-04-30 00:18:48,379 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 00:18:48,380 WARN clearConfigHistory, getBeforeStamp:2025-03-31 00:18:48.0, pageSize:1000
+
+2025-04-30 00:18:48,397 WARN history config cleaner successfully
+
+2025-04-30 00:18:48,432 INFO [capacityManagement] start correct usage
+
+2025-04-30 00:18:48,456 INFO [capacityManagement] end correct usage, cost: 0.0244495s
+
+2025-04-30 00:28:48,409 WARN clearHistoryConfig get scheduled
+
+2025-04-30 00:28:48,410 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 00:28:48,412 WARN clearConfigHistory, getBeforeStamp:2025-03-31 00:28:48.0, pageSize:1000
+
+2025-04-30 00:28:48,434 WARN history config cleaner successfully
+
+2025-04-30 00:28:48,469 INFO [capacityManagement] start correct usage
+
+2025-04-30 00:28:48,495 INFO [capacityManagement] end correct usage, cost: 0.026486333s
+
+2025-04-30 00:38:48,367 WARN clearHistoryConfig get scheduled
+
+2025-04-30 00:38:48,369 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 00:38:48,370 WARN clearConfigHistory, getBeforeStamp:2025-03-31 00:38:48.0, pageSize:1000
+
+2025-04-30 00:38:48,395 WARN history config cleaner successfully
+
+2025-04-30 00:38:48,426 INFO [capacityManagement] start correct usage
+
+2025-04-30 00:38:48,452 INFO [capacityManagement] end correct usage, cost: 0.025453042s
+
+2025-04-30 00:48:48,401 WARN clearHistoryConfig get scheduled
+
+2025-04-30 00:48:48,402 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 00:48:48,403 WARN clearConfigHistory, getBeforeStamp:2025-03-31 00:48:48.0, pageSize:1000
+
+2025-04-30 00:48:48,425 WARN history config cleaner successfully
+
+2025-04-30 00:48:48,458 INFO [capacityManagement] start correct usage
+
+2025-04-30 00:48:48,483 INFO [capacityManagement] end correct usage, cost: 0.025393125s
+
+2025-04-30 00:58:48,427 WARN clearHistoryConfig get scheduled
+
+2025-04-30 00:58:48,427 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 00:58:48,428 WARN clearConfigHistory, getBeforeStamp:2025-03-31 00:58:48.0, pageSize:1000
+
+2025-04-30 00:58:48,458 WARN history config cleaner successfully
+
+2025-04-30 00:58:48,489 INFO [capacityManagement] start correct usage
+
+2025-04-30 00:58:48,515 INFO [capacityManagement] end correct usage, cost: 0.026306791s
+
+2025-04-30 01:08:48,462 WARN clearHistoryConfig get scheduled
+
+2025-04-30 01:08:48,463 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 01:08:48,464 WARN clearConfigHistory, getBeforeStamp:2025-03-31 01:08:48.0, pageSize:1000
+
+2025-04-30 01:08:48,484 WARN history config cleaner successfully
+
+2025-04-30 01:08:48,521 INFO [capacityManagement] start correct usage
+
+2025-04-30 01:08:48,548 INFO [capacityManagement] end correct usage, cost: 0.026637167s
+
+2025-04-30 01:18:48,490 WARN clearHistoryConfig get scheduled
+
+2025-04-30 01:18:48,491 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 01:18:48,493 WARN clearConfigHistory, getBeforeStamp:2025-03-31 01:18:48.0, pageSize:1000
+
+2025-04-30 01:18:48,511 WARN history config cleaner successfully
+
+2025-04-30 01:18:48,550 INFO [capacityManagement] start correct usage
+
+2025-04-30 01:18:48,577 INFO [capacityManagement] end correct usage, cost: 0.026694542s
+
+2025-04-30 01:24:00,519 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@26ce6bd7 (Communications link failure
+
+The last packet successfully received from the server was 822,238 milliseconds ago. The last packet sent successfully to the server was 822,246 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 01:28:48,516 WARN clearHistoryConfig get scheduled
+
+2025-04-30 01:28:48,518 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 01:28:48,519 WARN clearConfigHistory, getBeforeStamp:2025-03-31 01:28:48.0, pageSize:1000
+
+2025-04-30 01:28:48,546 WARN history config cleaner successfully
+
+2025-04-30 01:28:48,583 INFO [capacityManagement] start correct usage
+
+2025-04-30 01:28:48,610 INFO [capacityManagement] end correct usage, cost: 0.027004875s
+
+2025-04-30 01:38:48,512 WARN clearHistoryConfig get scheduled
+
+2025-04-30 01:38:48,513 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 01:38:48,514 WARN clearConfigHistory, getBeforeStamp:2025-03-31 01:38:48.0, pageSize:1000
+
+2025-04-30 01:38:48,540 WARN history config cleaner successfully
+
+2025-04-30 01:38:48,580 INFO [capacityManagement] start correct usage
+
+2025-04-30 01:38:48,608 INFO [capacityManagement] end correct usage, cost: 0.02805375s
+
+2025-04-30 01:43:18,016 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@78168d58 (Communications link failure
+
+The last packet successfully received from the server was 119,354 milliseconds ago. The last packet sent successfully to the server was 119,364 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 01:43:20,105 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m1s702ms).
+
+2025-04-30 01:43:21,358 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@37bddf10 (Communications link failure
+
+The last packet successfully received from the server was 1,160,778 milliseconds ago. The last packet sent successfully to the server was 1,160,785 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 02:02:23,183 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@43d4f8c8 (Communications link failure
+
+The last packet successfully received from the server was 1,126,773 milliseconds ago. The last packet sent successfully to the server was 1,126,784 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 02:02:25,634 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=19m5s529ms).
+
+2025-04-30 02:19:33,951 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@794f111f (Communications link failure
+
+The last packet successfully received from the server was 2,175,852 milliseconds ago. The last packet sent successfully to the server was 2,175,862 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 02:55:25,215 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=52m59s580ms).
+
+2025-04-30 02:57:17,428 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m52s214ms).
+
+2025-04-30 03:13:40,743 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@64766339 (Communications link failure
+
+The last packet successfully received from the server was 1,027,426 milliseconds ago. The last packet sent successfully to the server was 1,027,433 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 03:13:41,756 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4ba2191b (Communications link failure
+
+The last packet successfully received from the server was 1,043,433 milliseconds ago. The last packet sent successfully to the server was 1,043,442 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 03:41:25,326 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=44m7s897ms).
+
+2025-04-30 03:59:57,271 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@78f08814 (Communications link failure
+
+The last packet successfully received from the server was 1,109,792 milliseconds ago. The last packet sent successfully to the server was 1,109,801 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 03:59:59,886 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@71627ae9 (Communications link failure
+
+The last packet successfully received from the server was 1,112,432 milliseconds ago. The last packet sent successfully to the server was 1,112,441 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 04:01:01,972 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=19m36s647ms).
+
+2025-04-30 04:03:16,627 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m14s655ms).
+
+2025-04-30 04:19:07,061 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@161a6c2f (Communications link failure
+
+The last packet successfully received from the server was 1,015,928 milliseconds ago. The last packet sent successfully to the server was 1,015,938 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 04:36:07,766 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@191e234e (Communications link failure
+
+The last packet successfully received from the server was 2,032,340 milliseconds ago. The last packet sent successfully to the server was 2,032,349 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 04:53:39,913 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@527a8b6a (Communications link failure
+
+The last packet successfully received from the server was 3,220,400 milliseconds ago. The last packet sent successfully to the server was 3,220,410 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 05:12:37,965 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h9m21s338ms).
+
+2025-04-30 05:14:34,600 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4d0ac728 (Communications link failure
+
+The last packet successfully received from the server was 109,049 milliseconds ago. The last packet sent successfully to the server was 109,059 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 05:14:34,938 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@5fd07abe (Communications link failure
+
+The last packet successfully received from the server was 110,148 milliseconds ago. The last packet sent successfully to the server was 110,158 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 05:14:44,008 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m6s43ms).
+
+2025-04-30 05:33:08,237 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@27a5e266 (Communications link failure
+
+The last packet successfully received from the server was 1,096,398 milliseconds ago. The last packet sent successfully to the server was 1,096,408 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 05:49:28,172 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@5d854785 (Communications link failure
+
+The last packet successfully received from the server was 2,091,405 milliseconds ago. The last packet sent successfully to the server was 2,091,414 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 06:07:10,397 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@1b16733 (Communications link failure
+
+The last packet successfully received from the server was 3,153,565 milliseconds ago. The last packet sent successfully to the server was 3,153,573 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 06:07:12,406 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=52m28s398ms).
+
+2025-04-30 06:27:00,424 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@5a268f8f (Communications link failure
+
+The last packet successfully received from the server was 121,002 milliseconds ago. The last packet sent successfully to the server was 121,012 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 06:27:01,412 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=19m49s6ms).
+
+2025-04-30 06:27:04,906 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@118b8d50 (Communications link failure
+
+The last packet successfully received from the server was 125,450 milliseconds ago. The last packet sent successfully to the server was 125,459 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 06:46:33,534 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=19m32s122ms).
+
+2025-04-30 06:46:36,574 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@727b17db (Communications link failure
+
+The last packet successfully received from the server was 1,058,189 milliseconds ago. The last packet sent successfully to the server was 1,058,198 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 06:46:37,064 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@30c8d37e (Communications link failure
+
+The last packet successfully received from the server was 1,121,019 milliseconds ago. The last packet sent successfully to the server was 1,121,027 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 07:20:08,322 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@7d64393a (Communications link failure
+
+The last packet successfully received from the server was 2,008,619 milliseconds ago. The last packet sent successfully to the server was 2,008,626 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 07:35:50,672 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@5d818fa (Communications link failure
+
+The last packet successfully received from the server was 2,957,006 milliseconds ago. The last packet sent successfully to the server was 2,957,013 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 07:35:55,284 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49m21s749ms).
+
+2025-04-30 07:38:59,646 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m4s363ms).
+
+2025-04-30 07:40:16,405 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@2ffa399f (Communications link failure
+
+The last packet successfully received from the server was 74,180 milliseconds ago. The last packet sent successfully to the server was 74,188 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 07:41:16,520 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m16s874ms).
+
+2025-04-30 07:42:21,784 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@50d9288e (Communications link failure
+
+The last packet successfully received from the server was 124,299 milliseconds ago. The last packet sent successfully to the server was 124,308 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 07:43:35,182 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m18s662ms).
+
+2025-04-30 08:00:35,781 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4d00deae (Communications link failure
+
+The last packet successfully received from the server was 1,088,646 milliseconds ago. The last packet sent successfully to the server was 1,088,653 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 08:00:39,971 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@3a6d3abb (Communications link failure
+
+The last packet successfully received from the server was 1,093,717 milliseconds ago. The last packet sent successfully to the server was 1,093,726 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 08:50:46,422 WARN clearHistoryConfig get scheduled
+
+2025-04-30 08:50:46,423 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 08:50:46,424 WARN clearConfigHistory, getBeforeStamp:2025-03-31 08:50:46.0, pageSize:1000
+
+2025-04-30 08:50:46,488 INFO [capacityManagement] start correct usage
+
+2025-04-30 08:50:46,537 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h7m11s355ms).
+
+2025-04-30 08:50:47,725 WARN history config cleaner successfully
+
+2025-04-30 08:50:47,777 INFO [capacityManagement] end correct usage, cost: 1.523738792s
+
+2025-04-30 08:52:49,345 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@7016dbe5 (Communications link failure
+
+The last packet successfully received from the server was 121,568 milliseconds ago. The last packet sent successfully to the server was 121,576 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 08:53:40,506 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@21ee1bfd (Communications link failure
+
+The last packet successfully received from the server was 172,720 milliseconds ago. The last packet sent successfully to the server was 172,728 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 08:53:49,052 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m2s515ms).
+
+2025-04-30 08:55:03,421 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m14s369ms).
+
+2025-04-30 09:13:31,019 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m27s598ms).
+
+2025-04-30 09:13:32,393 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@56da0b95 (Communications link failure
+
+The last packet successfully received from the server was 1,051,711 milliseconds ago. The last packet sent successfully to the server was 1,051,720 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 09:13:32,601 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@20743cfd (Communications link failure
+
+The last packet successfully received from the server was 1,051,934 milliseconds ago. The last packet sent successfully to the server was 1,051,945 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 09:40:58,138 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=27m27s119ms).
+
+2025-04-30 09:49:36,054 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m37s916ms).
+
+2025-04-30 09:57:07,428 WARN clearHistoryConfig get scheduled
+
+2025-04-30 09:57:07,430 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 09:57:07,431 WARN clearConfigHistory, getBeforeStamp:2025-03-31 09:57:07.0, pageSize:1000
+
+2025-04-30 09:57:07,471 WARN history config cleaner successfully
+
+2025-04-30 09:57:07,486 INFO [capacityManagement] start correct usage
+
+2025-04-30 09:57:07,511 INFO [capacityManagement] end correct usage, cost: 0.025105291s
+
+2025-04-30 10:07:07,461 WARN clearHistoryConfig get scheduled
+
+2025-04-30 10:07:07,462 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 10:07:07,464 WARN clearConfigHistory, getBeforeStamp:2025-03-31 10:07:07.0, pageSize:1000
+
+2025-04-30 10:07:07,482 WARN history config cleaner successfully
+
+2025-04-30 10:07:07,504 INFO [capacityManagement] start correct usage
+
+2025-04-30 10:07:07,528 INFO [capacityManagement] end correct usage, cost: 0.024122542s
+
+2025-04-30 10:17:07,475 WARN clearHistoryConfig get scheduled
+
+2025-04-30 10:17:07,476 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 10:17:07,478 WARN clearConfigHistory, getBeforeStamp:2025-03-31 10:17:07.0, pageSize:1000
+
+2025-04-30 10:17:07,501 WARN history config cleaner successfully
+
+2025-04-30 10:17:07,519 INFO [capacityManagement] start correct usage
+
+2025-04-30 10:17:07,544 INFO [capacityManagement] end correct usage, cost: 0.025409792s
+
+2025-04-30 10:27:07,491 WARN clearHistoryConfig get scheduled
+
+2025-04-30 10:27:07,492 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 10:27:07,494 WARN clearConfigHistory, getBeforeStamp:2025-03-31 10:27:07.0, pageSize:1000
+
+2025-04-30 10:27:07,517 WARN history config cleaner successfully
+
+2025-04-30 10:27:07,538 INFO [capacityManagement] start correct usage
+
+2025-04-30 10:27:07,595 INFO [capacityManagement] end correct usage, cost: 0.056999833s
+
+2025-04-30 10:37:07,509 WARN clearHistoryConfig get scheduled
+
+2025-04-30 10:37:07,509 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 10:37:07,510 WARN clearConfigHistory, getBeforeStamp:2025-03-31 10:37:07.0, pageSize:1000
+
+2025-04-30 10:37:07,530 WARN history config cleaner successfully
+
+2025-04-30 10:37:07,598 INFO [capacityManagement] start correct usage
+
+2025-04-30 10:37:07,624 INFO [capacityManagement] end correct usage, cost: 0.0261025s
+
+2025-04-30 10:47:07,575 WARN clearHistoryConfig get scheduled
+
+2025-04-30 10:47:07,575 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 10:47:07,576 WARN clearConfigHistory, getBeforeStamp:2025-03-31 10:47:07.0, pageSize:1000
+
+2025-04-30 10:47:07,594 WARN history config cleaner successfully
+
+2025-04-30 10:47:07,669 INFO [capacityManagement] start correct usage
+
+2025-04-30 10:47:07,701 INFO [capacityManagement] end correct usage, cost: 0.031523208s
+
+2025-04-30 10:57:07,593 WARN clearHistoryConfig get scheduled
+
+2025-04-30 10:57:07,594 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 10:57:07,595 WARN clearConfigHistory, getBeforeStamp:2025-03-31 10:57:07.0, pageSize:1000
+
+2025-04-30 10:57:07,632 WARN history config cleaner successfully
+
+2025-04-30 10:57:07,696 INFO [capacityManagement] start correct usage
+
+2025-04-30 10:57:07,732 INFO [capacityManagement] end correct usage, cost: 0.036072417s
+
+2025-04-30 11:07:07,628 WARN clearHistoryConfig get scheduled
+
+2025-04-30 11:07:07,629 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 11:07:07,631 WARN clearConfigHistory, getBeforeStamp:2025-03-31 11:07:07.0, pageSize:1000
+
+2025-04-30 11:07:07,664 WARN history config cleaner successfully
+
+2025-04-30 11:07:07,731 INFO [capacityManagement] start correct usage
+
+2025-04-30 11:07:07,758 INFO [capacityManagement] end correct usage, cost: 0.026970209s
+
+2025-04-30 11:17:07,658 WARN clearHistoryConfig get scheduled
+
+2025-04-30 11:17:07,659 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 11:17:07,661 WARN clearConfigHistory, getBeforeStamp:2025-03-31 11:17:07.0, pageSize:1000
+
+2025-04-30 11:17:07,693 WARN history config cleaner successfully
+
+2025-04-30 11:17:07,754 INFO [capacityManagement] start correct usage
+
+2025-04-30 11:17:07,792 INFO [capacityManagement] end correct usage, cost: 0.037746417s
+
+2025-04-30 11:24:05,917 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m59s169ms).
+
+2025-04-30 11:25:22,063 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m16s145ms).
+
+2025-04-30 11:28:52,772 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m30s710ms).
+
+2025-04-30 11:45:51,945 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@6f9981af (Communications link failure
+
+The last packet successfully received from the server was 1,021,808 milliseconds ago. The last packet sent successfully to the server was 1,021,873 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 12:18:30,174 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49m37s402ms).
+
+2025-04-30 12:36:08,573 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4201cab9 (Communications link failure
+
+The last packet successfully received from the server was 4,022,945 milliseconds ago. The last packet sent successfully to the server was 4,022,955 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 12:38:07,649 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=19m37s475ms).
+
+2025-04-30 12:41:01,848 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m54s199ms).
+
+2025-04-30 12:53:44,277 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@714ab28 (Communications link failure
+
+The last packet successfully received from the server was 884,863 milliseconds ago. The last packet sent successfully to the server was 884,874 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 12:53:45,477 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@7f2bfb9f (Communications link failure
+
+The last packet successfully received from the server was 761,530 milliseconds ago. The last packet sent successfully to the server was 761,540 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 12:53:56,968 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m55s120ms).
+
+2025-04-30 12:55:27,850 WARN clearHistoryConfig get scheduled
+
+2025-04-30 12:55:27,850 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 12:55:27,855 WARN clearConfigHistory, getBeforeStamp:2025-03-31 12:55:27.0, pageSize:1000
+
+2025-04-30 12:55:27,924 WARN history config cleaner successfully
+
+2025-04-30 12:55:27,948 INFO [capacityManagement] start correct usage
+
+2025-04-30 12:55:27,972 INFO [capacityManagement] end correct usage, cost: 0.024060459s
+
+2025-04-30 13:05:27,925 WARN clearHistoryConfig get scheduled
+
+2025-04-30 13:05:27,926 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 13:05:27,928 WARN clearConfigHistory, getBeforeStamp:2025-03-31 13:05:27.0, pageSize:1000
+
+2025-04-30 13:05:27,945 WARN history config cleaner successfully
+
+2025-04-30 13:05:27,969 INFO [capacityManagement] start correct usage
+
+2025-04-30 13:05:27,993 INFO [capacityManagement] end correct usage, cost: 0.023988791s
+
+2025-04-30 13:11:17,316 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@3fb5e1f6 (Communications link failure
+
+The last packet successfully received from the server was 1,044,237 milliseconds ago. The last packet sent successfully to the server was 1,044,244 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 13:15:28,096 WARN clearHistoryConfig get scheduled
+
+2025-04-30 13:15:28,098 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 13:15:28,099 WARN clearConfigHistory, getBeforeStamp:2025-03-31 13:15:28.0, pageSize:1000
+
+2025-04-30 13:15:28,142 INFO [capacityManagement] start correct usage
+
+2025-04-30 13:15:28,194 WARN history config cleaner successfully
+
+2025-04-30 13:15:28,221 INFO [capacityManagement] end correct usage, cost: 0.078185708s
+
+2025-04-30 13:25:28,209 WARN clearHistoryConfig get scheduled
+
+2025-04-30 13:25:28,210 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 13:25:28,214 WARN clearConfigHistory, getBeforeStamp:2025-03-31 13:25:28.0, pageSize:1000
+
+2025-04-30 13:25:28,239 WARN history config cleaner successfully
+
+2025-04-30 13:25:28,245 INFO [capacityManagement] start correct usage
+
+2025-04-30 13:25:28,270 INFO [capacityManagement] end correct usage, cost: 0.024761041s
+
+2025-04-30 13:27:40,845 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@6a5a7a67 (Communications link failure
+
+The last packet successfully received from the server was 703,445 milliseconds ago. The last packet sent successfully to the server was 703,457 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 13:32:14,151 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m16s648ms).
+
+2025-04-30 13:33:28,698 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m14s546ms).
+
+2025-04-30 13:36:59,451 WARN clearHistoryConfig get scheduled
+
+2025-04-30 13:36:59,451 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 13:36:59,453 WARN clearConfigHistory, getBeforeStamp:2025-03-31 13:36:59.0, pageSize:1000
+
+2025-04-30 13:36:59,474 WARN history config cleaner successfully
+
+2025-04-30 13:36:59,483 INFO [capacityManagement] start correct usage
+
+2025-04-30 13:36:59,508 INFO [capacityManagement] end correct usage, cost: 0.024464083s
+
+2025-04-30 13:46:59,496 WARN clearHistoryConfig get scheduled
+
+2025-04-30 13:46:59,498 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 13:46:59,499 WARN clearConfigHistory, getBeforeStamp:2025-03-31 13:46:59.0, pageSize:1000
+
+2025-04-30 13:46:59,523 INFO [capacityManagement] start correct usage
+
+2025-04-30 13:46:59,526 WARN history config cleaner successfully
+
+2025-04-30 13:47:09,538 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@54f8f70 (Communications link failure
+
+The last packet successfully received from the server was 820,755 milliseconds ago. The last packet sent successfully to the server was 820,763 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 13:56:59,543 WARN clearHistoryConfig get scheduled
+
+2025-04-30 13:56:59,543 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 13:56:59,545 WARN clearConfigHistory, getBeforeStamp:2025-03-31 13:56:59.0, pageSize:1000
+
+2025-04-30 13:56:59,563 WARN history config cleaner successfully
+
+2025-04-30 14:06:59,578 WARN clearHistoryConfig get scheduled
+
+2025-04-30 14:06:59,579 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 14:06:59,582 WARN clearConfigHistory, getBeforeStamp:2025-03-31 14:06:59.0, pageSize:1000
+
+2025-04-30 14:06:59,638 WARN history config cleaner successfully
+
+2025-04-30 14:16:59,652 WARN clearHistoryConfig get scheduled
+
+2025-04-30 14:16:59,653 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 14:16:59,654 WARN clearConfigHistory, getBeforeStamp:2025-03-31 14:16:59.0, pageSize:1000
+
+2025-04-30 14:16:59,680 WARN history config cleaner successfully
+
+2025-04-30 14:17:11,669 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@15fa78e1 (Communications link failure
+
+The last packet successfully received from the server was 1,084,504 milliseconds ago. The last packet sent successfully to the server was 1,084,513 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-04-30 14:26:59,694 WARN clearHistoryConfig get scheduled
+
+2025-04-30 14:26:59,696 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-04-30 14:26:59,697 WARN clearConfigHistory, getBeforeStamp:2025-03-31 14:26:59.0, pageSize:1000
+
+2025-04-30 14:26:59,723 WARN history config cleaner successfully
+

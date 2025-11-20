@@ -1,0 +1,1473 @@
+2025-05-04 00:01:06,613 WARN clearHistoryConfig get scheduled
+
+2025-05-04 00:01:06,614 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 00:01:06,616 WARN clearConfigHistory, getBeforeStamp:2025-04-04 00:01:06.0, pageSize:1000
+
+2025-05-04 00:01:06,759 WARN history config cleaner successfully
+
+2025-05-04 00:11:06,767 WARN clearHistoryConfig get scheduled
+
+2025-05-04 00:11:06,769 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 00:11:06,770 WARN clearConfigHistory, getBeforeStamp:2025-04-04 00:11:06.0, pageSize:1000
+
+2025-05-04 00:11:06,849 WARN history config cleaner successfully
+
+2025-05-04 00:16:08,930 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@8f28a7e (Communications link failure
+
+The last packet successfully received from the server was 614,436 milliseconds ago. The last packet sent successfully to the server was 614,492 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 00:16:39,508 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@50c5e831 (Communications link failure
+
+The last packet successfully received from the server was 494,800 milliseconds ago. The last packet sent successfully to the server was 494,847 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 00:35:49,598 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m55s57ms).
+
+2025-05-04 00:36:07,210 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4faf28d6 (Communications link failure
+
+The last packet successfully received from the server was 945,026 milliseconds ago. The last packet sent successfully to the server was 945,061 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 00:36:07,747 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@2b128860 (Communications link failure
+
+The last packet successfully received from the server was 1,167,930 milliseconds ago. The last packet sent successfully to the server was 1,167,963 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 00:36:31,851 WARN clearHistoryConfig get scheduled
+
+2025-05-04 00:36:31,852 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 00:36:31,853 WARN clearConfigHistory, getBeforeStamp:2025-04-04 00:36:31.0, pageSize:1000
+
+2025-05-04 00:36:32,112 WARN history config cleaner successfully
+
+2025-05-04 00:46:32,114 WARN clearHistoryConfig get scheduled
+
+2025-05-04 00:46:32,116 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 00:46:32,116 WARN clearConfigHistory, getBeforeStamp:2025-04-04 00:46:32.0, pageSize:1000
+
+2025-05-04 00:46:42,119 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@6dcf5602 (Communications link failure
+
+The last packet successfully received from the server was 441,905 milliseconds ago. The last packet sent successfully to the server was 442,126 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 00:46:42,121 ERROR clearConfigHistory error : org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection
+
+2025-05-04 00:56:42,085 WARN clearHistoryConfig get scheduled
+
+2025-05-04 00:56:42,086 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 00:56:42,087 WARN clearConfigHistory, getBeforeStamp:2025-04-04 00:56:42.0, pageSize:1000
+
+2025-05-04 00:56:42,204 WARN history config cleaner successfully
+
+2025-05-04 01:05:39,451 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@60936172 (Communications link failure
+
+The last packet successfully received from the server was 1,008,171 milliseconds ago. The last packet sent successfully to the server was 1,008,203 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 01:06:42,223 WARN clearHistoryConfig get scheduled
+
+2025-05-04 01:06:42,224 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 01:06:42,224 WARN clearConfigHistory, getBeforeStamp:2025-04-04 01:06:42.0, pageSize:1000
+
+2025-05-04 01:06:42,290 WARN history config cleaner successfully
+
+2025-05-04 01:16:42,297 WARN clearHistoryConfig get scheduled
+
+2025-05-04 01:16:42,299 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 01:16:42,299 WARN clearConfigHistory, getBeforeStamp:2025-04-04 01:16:42.0, pageSize:1000
+
+2025-05-04 01:16:42,431 WARN history config cleaner successfully
+
+2025-05-04 01:26:42,485 WARN clearHistoryConfig get scheduled
+
+2025-05-04 01:26:42,486 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 01:26:42,486 WARN clearConfigHistory, getBeforeStamp:2025-04-04 01:26:42.0, pageSize:1000
+
+2025-05-04 01:26:42,587 WARN history config cleaner successfully
+
+2025-05-04 01:36:42,598 WARN clearHistoryConfig get scheduled
+
+2025-05-04 01:36:42,600 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 01:36:42,600 WARN clearConfigHistory, getBeforeStamp:2025-04-04 01:36:42.0, pageSize:1000
+
+2025-05-04 01:36:42,692 WARN history config cleaner successfully
+
+2025-05-04 01:37:15,282 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=54s903ms).
+
+2025-05-04 01:49:51,217 WARN HikariPool-1 - Connection com.mysql.cj.jdbc.ConnectionImpl@4a1a6a85 marked as broken because of SQLSTATE(null), ErrorCode(0)
+
+com.mysql.cj.jdbc.exceptions.MySQLTimeoutException: Statement cancelled due to timeout or client request
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:113)
+	at com.mysql.cj.jdbc.StatementImpl.checkCancelTimeout(StatementImpl.java:2160)
+	at com.mysql.cj.protocol.a.NativeProtocol.sendQueryPacket(NativeProtocol.java:1132)
+	at com.mysql.cj.NativeSession.execSQL(NativeSession.java:660)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:889)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:968)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.springframework.jdbc.core.JdbcTemplate$1.doInPreparedStatement(JdbcTemplate.java:732)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:658)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:723)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:754)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:767)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:820)
+	at com.alibaba.nacos.plugin.auth.impl.persistence.extrnal.AuthExternalPaginationHelperImpl.fetchPage(AuthExternalPaginationHelperImpl.java:101)
+	at com.alibaba.nacos.plugin.auth.impl.persistence.extrnal.AuthExternalPaginationHelperImpl.fetchPage(AuthExternalPaginationHelperImpl.java:63)
+	at com.alibaba.nacos.plugin.auth.impl.persistence.ExternalUserPersistServiceImpl.getUsers(ExternalUserPersistServiceImpl.java:147)
+	at com.alibaba.nacos.plugin.auth.impl.users.NacosUserServiceDirectImpl.getUsers(NacosUserServiceDirectImpl.java:66)
+	at com.alibaba.nacos.plugin.auth.impl.users.AbstractCachedUserService.reload(AbstractCachedUserService.java:47)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.runInternal(ScheduledMethodRunnable.java:130)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.lambda$run$2(ScheduledMethodRunnable.java:124)
+	at io.micrometer.observation.Observation.observe(Observation.java:498)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:124)
+	at org.springframework.scheduling.config.Task$OutcomeTrackingRunnable.run(Task.java:85)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-05-04 01:50:01,221 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@293d3ee6 (Communications link failure
+
+The last packet successfully received from the server was 895,203 milliseconds ago. The last packet sent successfully to the server was 895,237 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 01:50:06,256 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@5ca52750 (Communications link failure
+
+The last packet successfully received from the server was 740,535 milliseconds ago. The last packet sent successfully to the server was 740,583 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 01:50:17,871 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m2s555ms).
+
+2025-05-04 01:58:40,151 WARN clearHistoryConfig get scheduled
+
+2025-05-04 01:58:40,152 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 01:58:40,153 WARN clearConfigHistory, getBeforeStamp:2025-04-04 01:58:40.0, pageSize:1000
+
+2025-05-04 01:58:40,259 WARN history config cleaner successfully
+
+2025-05-04 02:08:40,289 WARN clearHistoryConfig get scheduled
+
+2025-05-04 02:08:40,289 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 02:08:40,289 WARN clearConfigHistory, getBeforeStamp:2025-04-04 02:08:40.0, pageSize:1000
+
+2025-05-04 02:08:40,474 WARN history config cleaner successfully
+
+2025-05-04 02:18:40,482 WARN clearHistoryConfig get scheduled
+
+2025-05-04 02:18:40,483 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 02:18:40,484 WARN clearConfigHistory, getBeforeStamp:2025-04-04 02:18:40.0, pageSize:1000
+
+2025-05-04 02:18:40,591 WARN history config cleaner successfully
+
+2025-05-04 02:28:40,618 WARN clearHistoryConfig get scheduled
+
+2025-05-04 02:28:40,619 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 02:28:40,620 WARN clearConfigHistory, getBeforeStamp:2025-04-04 02:28:40.0, pageSize:1000
+
+2025-05-04 02:28:40,719 WARN history config cleaner successfully
+
+2025-05-04 02:38:40,745 WARN clearHistoryConfig get scheduled
+
+2025-05-04 02:38:40,746 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 02:38:40,746 WARN clearConfigHistory, getBeforeStamp:2025-04-04 02:38:40.0, pageSize:1000
+
+2025-05-04 02:38:40,813 WARN history config cleaner successfully
+
+2025-05-04 02:48:40,825 WARN clearHistoryConfig get scheduled
+
+2025-05-04 02:48:40,826 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 02:48:40,827 WARN clearConfigHistory, getBeforeStamp:2025-04-04 02:48:40.0, pageSize:1000
+
+2025-05-04 02:48:40,939 WARN history config cleaner successfully
+
+2025-05-04 03:06:13,599 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s960ms).
+
+2025-05-04 03:06:25,914 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4a89ad52 (Communications link failure
+
+The last packet successfully received from the server was 944,961 milliseconds ago. The last packet sent successfully to the server was 945,001 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 03:06:27,090 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4134a443 (Communications link failure
+
+The last packet successfully received from the server was 946,101 milliseconds ago. The last packet sent successfully to the server was 946,134 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 03:14:05,890 WARN clearHistoryConfig get scheduled
+
+2025-05-04 03:14:05,891 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 03:14:05,893 WARN clearConfigHistory, getBeforeStamp:2025-04-04 03:14:05.0, pageSize:1000
+
+2025-05-04 03:14:06,001 WARN history config cleaner successfully
+
+2025-05-04 03:24:06,005 WARN clearHistoryConfig get scheduled
+
+2025-05-04 03:24:06,005 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 03:24:06,005 WARN clearConfigHistory, getBeforeStamp:2025-04-04 03:24:06.0, pageSize:1000
+
+2025-05-04 03:24:06,097 WARN history config cleaner successfully
+
+2025-05-04 03:31:13,288 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@36f653f1 (Communications link failure
+
+The last packet successfully received from the server was 299,079 milliseconds ago. The last packet sent successfully to the server was 299,113 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 03:34:06,070 WARN clearHistoryConfig get scheduled
+
+2025-05-04 03:34:06,071 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 03:34:06,071 WARN clearConfigHistory, getBeforeStamp:2025-04-04 03:34:06.0, pageSize:1000
+
+2025-05-04 03:34:06,138 WARN history config cleaner successfully
+
+2025-05-04 03:44:06,131 WARN clearHistoryConfig get scheduled
+
+2025-05-04 03:44:06,132 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 03:44:06,133 WARN clearConfigHistory, getBeforeStamp:2025-04-04 03:44:06.0, pageSize:1000
+
+2025-05-04 03:44:06,271 WARN history config cleaner successfully
+
+2025-05-04 03:54:06,248 WARN clearHistoryConfig get scheduled
+
+2025-05-04 03:54:06,249 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 03:54:06,249 WARN clearConfigHistory, getBeforeStamp:2025-04-04 03:54:06.0, pageSize:1000
+
+2025-05-04 03:54:06,366 WARN history config cleaner successfully
+
+2025-05-04 04:02:02,186 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@6242ac39 (Communications link failure
+
+The last packet successfully received from the server was 497,800 milliseconds ago. The last packet sent successfully to the server was 497,835 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 04:04:06,417 WARN clearHistoryConfig get scheduled
+
+2025-05-04 04:04:06,418 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 04:04:06,418 WARN clearConfigHistory, getBeforeStamp:2025-04-04 04:04:06.0, pageSize:1000
+
+2025-05-04 04:04:06,552 WARN history config cleaner successfully
+
+2025-05-04 04:07:39,102 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=54s840ms).
+
+2025-05-04 04:24:34,243 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m55s131ms).
+
+2025-05-04 04:24:36,608 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4a5c96dc (Communications link failure
+
+The last packet successfully received from the server was 942,928 milliseconds ago. The last packet sent successfully to the server was 942,966 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 04:24:43,367 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@447531c7 (Communications link failure
+
+The last packet successfully received from the server was 1,119,735 milliseconds ago. The last packet sent successfully to the server was 1,119,770 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 04:29:56,488 WARN clearHistoryConfig get scheduled
+
+2025-05-04 04:29:56,490 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 04:29:56,492 WARN clearConfigHistory, getBeforeStamp:2025-04-04 04:29:56.0, pageSize:1000
+
+2025-05-04 04:29:56,571 WARN history config cleaner successfully
+
+2025-05-04 04:39:06,916 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@60a6e841 (Communications link failure
+
+The last packet successfully received from the server was 452,112 milliseconds ago. The last packet sent successfully to the server was 452,330 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 04:39:56,572 WARN clearHistoryConfig get scheduled
+
+2025-05-04 04:39:56,574 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 04:39:56,574 WARN clearConfigHistory, getBeforeStamp:2025-04-04 04:39:56.0, pageSize:1000
+
+2025-05-04 04:39:56,649 WARN history config cleaner successfully
+
+2025-05-04 04:49:56,652 WARN clearHistoryConfig get scheduled
+
+2025-05-04 04:49:56,653 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 04:49:56,654 WARN clearConfigHistory, getBeforeStamp:2025-04-04 04:49:56.0, pageSize:1000
+
+2025-05-04 04:49:56,756 WARN history config cleaner successfully
+
+2025-05-04 04:57:58,931 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@54949c94 (Communications link failure
+
+The last packet successfully received from the server was 773,941 milliseconds ago. The last packet sent successfully to the server was 774,166 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 04:59:56,810 WARN clearHistoryConfig get scheduled
+
+2025-05-04 04:59:56,811 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 04:59:56,812 WARN clearConfigHistory, getBeforeStamp:2025-04-04 04:59:56.0, pageSize:1000
+
+2025-05-04 04:59:56,905 WARN history config cleaner successfully
+
+2025-05-04 05:09:56,912 WARN clearHistoryConfig get scheduled
+
+2025-05-04 05:09:56,913 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 05:09:56,914 WARN clearConfigHistory, getBeforeStamp:2025-04-04 05:09:56.0, pageSize:1000
+
+2025-05-04 05:09:57,015 WARN history config cleaner successfully
+
+2025-05-04 05:19:57,024 WARN clearHistoryConfig get scheduled
+
+2025-05-04 05:19:57,025 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 05:19:57,026 WARN clearConfigHistory, getBeforeStamp:2025-04-04 05:19:57.0, pageSize:1000
+
+2025-05-04 05:19:57,097 WARN history config cleaner successfully
+
+2025-05-04 05:23:38,482 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@3555d929 (Communications link failure
+
+The last packet successfully received from the server was 483,240 milliseconds ago. The last packet sent successfully to the server was 483,279 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 05:29:57,100 WARN clearHistoryConfig get scheduled
+
+2025-05-04 05:29:57,101 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 05:29:57,103 WARN clearConfigHistory, getBeforeStamp:2025-04-04 05:29:57.0, pageSize:1000
+
+2025-05-04 05:29:57,176 WARN history config cleaner successfully
+
+2025-05-04 05:39:57,184 WARN clearHistoryConfig get scheduled
+
+2025-05-04 05:39:57,186 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 05:39:57,186 WARN clearConfigHistory, getBeforeStamp:2025-04-04 05:39:57.0, pageSize:1000
+
+2025-05-04 05:39:57,260 WARN history config cleaner successfully
+
+2025-05-04 05:49:48,513 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4c6a6970 (Communications link failure
+
+The last packet successfully received from the server was 252,896 milliseconds ago. The last packet sent successfully to the server was 252,937 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 05:49:57,294 WARN clearHistoryConfig get scheduled
+
+2025-05-04 05:49:57,294 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 05:49:57,295 WARN clearConfigHistory, getBeforeStamp:2025-04-04 05:49:57.0, pageSize:1000
+
+2025-05-04 05:49:57,392 WARN history config cleaner successfully
+
+2025-05-04 05:59:57,402 WARN clearHistoryConfig get scheduled
+
+2025-05-04 05:59:57,404 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 05:59:57,405 WARN clearConfigHistory, getBeforeStamp:2025-04-04 05:59:57.0, pageSize:1000
+
+2025-05-04 05:59:57,514 WARN history config cleaner successfully
+
+2025-05-04 06:08:51,637 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@578bd88d (Communications link failure
+
+The last packet successfully received from the server was 405,828 milliseconds ago. The last packet sent successfully to the server was 405,870 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 06:09:57,503 WARN clearHistoryConfig get scheduled
+
+2025-05-04 06:09:57,504 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 06:09:57,505 WARN clearConfigHistory, getBeforeStamp:2025-04-04 06:09:57.0, pageSize:1000
+
+2025-05-04 06:09:57,635 WARN history config cleaner successfully
+
+2025-05-04 06:19:57,637 WARN clearHistoryConfig get scheduled
+
+2025-05-04 06:19:57,639 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 06:19:57,639 WARN clearConfigHistory, getBeforeStamp:2025-04-04 06:19:57.0, pageSize:1000
+
+2025-05-04 06:19:57,760 WARN history config cleaner successfully
+
+2025-05-04 06:24:52,308 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@53ae66a0 (Communications link failure
+
+The last packet successfully received from the server was 509,117 milliseconds ago. The last packet sent successfully to the server was 509,153 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 06:25:22,444 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@7d5af52e (Communications link failure
+
+The last packet successfully received from the server was 496,434 milliseconds ago. The last packet sent successfully to the server was 496,496 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 06:45:20,584 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@66d212df (Communications link failure
+
+The last packet successfully received from the server was 945,078 milliseconds ago. The last packet sent successfully to the server was 945,115 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 06:45:21,824 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@220d231a (Communications link failure
+
+The last packet successfully received from the server was 1,199,033 milliseconds ago. The last packet sent successfully to the server was 1,199,067 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 06:45:22,823 WARN clearHistoryConfig get scheduled
+
+2025-05-04 06:45:22,824 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 06:45:22,825 WARN clearConfigHistory, getBeforeStamp:2025-04-04 06:45:22.0, pageSize:1000
+
+2025-05-04 06:45:22,941 WARN history config cleaner successfully
+
+2025-05-04 06:45:30,851 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m55s70ms).
+
+2025-05-04 06:55:22,932 WARN clearHistoryConfig get scheduled
+
+2025-05-04 06:55:22,932 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 06:55:22,933 WARN clearConfigHistory, getBeforeStamp:2025-04-04 06:55:22.0, pageSize:1000
+
+2025-05-04 06:55:23,006 WARN history config cleaner successfully
+
+2025-05-04 07:05:23,011 WARN clearHistoryConfig get scheduled
+
+2025-05-04 07:05:23,012 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 07:05:23,012 WARN clearConfigHistory, getBeforeStamp:2025-04-04 07:05:23.0, pageSize:1000
+
+2025-05-04 07:05:23,106 WARN history config cleaner successfully
+
+2025-05-04 07:06:35,317 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@28aaf827 (Communications link failure
+
+The last packet successfully received from the server was 662,979 milliseconds ago. The last packet sent successfully to the server was 663,017 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 07:15:23,109 WARN clearHistoryConfig get scheduled
+
+2025-05-04 07:15:23,110 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 07:15:23,112 WARN clearConfigHistory, getBeforeStamp:2025-04-04 07:15:23.0, pageSize:1000
+
+2025-05-04 07:15:23,216 WARN history config cleaner successfully
+
+2025-05-04 07:25:23,201 WARN clearHistoryConfig get scheduled
+
+2025-05-04 07:25:23,202 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 07:25:23,203 WARN clearConfigHistory, getBeforeStamp:2025-04-04 07:25:23.0, pageSize:1000
+
+2025-05-04 07:25:23,305 WARN history config cleaner successfully
+
+2025-05-04 07:35:23,311 WARN clearHistoryConfig get scheduled
+
+2025-05-04 07:35:23,312 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 07:35:23,312 WARN clearConfigHistory, getBeforeStamp:2025-04-04 07:35:23.0, pageSize:1000
+
+2025-05-04 07:35:23,420 WARN history config cleaner successfully
+
+2025-05-04 07:42:06,017 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4fb49d75 (Communications link failure
+
+The last packet successfully received from the server was 359,010 milliseconds ago. The last packet sent successfully to the server was 359,059 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 07:45:23,426 WARN clearHistoryConfig get scheduled
+
+2025-05-04 07:45:23,428 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 07:45:23,429 WARN clearConfigHistory, getBeforeStamp:2025-04-04 07:45:23.0, pageSize:1000
+
+2025-05-04 07:45:23,562 WARN history config cleaner successfully
+
+2025-05-04 07:47:56,518 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=54s879ms).
+
+2025-05-04 08:01:24,763 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m28s245ms).
+
+2025-05-04 08:01:33,490 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@65bc2d3f (Communications link failure
+
+The last packet successfully received from the server was 793,761 milliseconds ago. The last packet sent successfully to the server was 793,845 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 08:01:42,499 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@1b66beda (Communications link failure
+
+The last packet successfully received from the server was 1,180,531 milliseconds ago. The last packet sent successfully to the server was 1,180,568 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 08:17:47,744 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@1c24530f (Communications link failure
+
+The last packet successfully received from the server was 943,752 milliseconds ago. The last packet sent successfully to the server was 943,793 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 08:17:49,039 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@321ed459 (Communications link failure
+
+The last packet successfully received from the server was 975,183 milliseconds ago. The last packet sent successfully to the server was 975,215 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 08:17:49,809 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m55s43ms).
+
+2025-05-04 08:24:11,703 WARN clearHistoryConfig get scheduled
+
+2025-05-04 08:24:11,703 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 08:24:11,704 WARN clearConfigHistory, getBeforeStamp:2025-04-04 08:24:11.0, pageSize:1000
+
+2025-05-04 08:24:11,826 WARN history config cleaner successfully
+
+2025-05-04 08:34:11,831 WARN clearHistoryConfig get scheduled
+
+2025-05-04 08:34:11,832 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 08:34:11,832 WARN clearConfigHistory, getBeforeStamp:2025-04-04 08:34:11.0, pageSize:1000
+
+2025-05-04 08:34:11,968 WARN history config cleaner successfully
+
+2025-05-04 08:44:11,935 WARN clearHistoryConfig get scheduled
+
+2025-05-04 08:44:11,937 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 08:44:11,937 WARN clearConfigHistory, getBeforeStamp:2025-04-04 08:44:11.0, pageSize:1000
+
+2025-05-04 08:44:12,068 WARN history config cleaner successfully
+
+2025-05-04 08:54:12,067 WARN clearHistoryConfig get scheduled
+
+2025-05-04 08:54:12,069 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 08:54:12,069 WARN clearConfigHistory, getBeforeStamp:2025-04-04 08:54:12.0, pageSize:1000
+
+2025-05-04 08:54:12,200 WARN history config cleaner successfully
+
+2025-05-04 09:04:12,178 WARN clearHistoryConfig get scheduled
+
+2025-05-04 09:04:12,180 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 09:04:12,181 WARN clearConfigHistory, getBeforeStamp:2025-04-04 09:04:12.0, pageSize:1000
+
+2025-05-04 09:04:12,253 WARN history config cleaner successfully
+
+2025-05-04 09:09:35,166 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@535a8c74 (Communications link failure
+
+The last packet successfully received from the server was 374,487 milliseconds ago. The last packet sent successfully to the server was 374,520 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 09:10:05,423 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@398be386 (Communications link failure
+
+The last packet successfully received from the server was 314,553 milliseconds ago. The last packet sent successfully to the server was 314,612 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 09:14:12,284 WARN clearHistoryConfig get scheduled
+
+2025-05-04 09:14:12,285 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 09:14:12,286 WARN clearConfigHistory, getBeforeStamp:2025-04-04 09:14:12.0, pageSize:1000
+
+2025-05-04 09:14:12,410 WARN history config cleaner successfully
+
+2025-05-04 09:19:00,540 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@760f66d4 (Communications link failure
+
+The last packet successfully received from the server was 534,774 milliseconds ago. The last packet sent successfully to the server was 534,812 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 09:34:45,481 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m54s937ms).
+
+2025-05-04 09:34:48,155 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@15e64690 (Communications link failure
+
+The last packet successfully received from the server was 937,115 milliseconds ago. The last packet sent successfully to the server was 937,153 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 09:34:55,986 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@53a3039e (Communications link failure
+
+The last packet successfully received from the server was 965,018 milliseconds ago. The last packet sent successfully to the server was 965,071 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 09:39:37,348 WARN clearHistoryConfig get scheduled
+
+2025-05-04 09:39:37,349 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 09:39:37,350 WARN clearConfigHistory, getBeforeStamp:2025-04-04 09:39:37.0, pageSize:1000
+
+2025-05-04 09:39:47,354 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@79b293e0 (Communications link failure
+
+The last packet successfully received from the server was 298,778 milliseconds ago. The last packet sent successfully to the server was 298,810 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 09:39:47,358 ERROR clearConfigHistory error : org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection
+
+2025-05-04 09:49:47,353 WARN clearHistoryConfig get scheduled
+
+2025-05-04 09:49:47,355 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 09:49:47,356 WARN clearConfigHistory, getBeforeStamp:2025-04-04 09:49:47.0, pageSize:1000
+
+2025-05-04 09:49:47,484 WARN history config cleaner successfully
+
+2025-05-04 09:56:34,226 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@7ed44d72 (Communications link failure
+
+The last packet successfully received from the server was 1,008,373 milliseconds ago. The last packet sent successfully to the server was 1,008,417 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 09:59:47,491 WARN clearHistoryConfig get scheduled
+
+2025-05-04 09:59:47,492 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 09:59:47,492 WARN clearConfigHistory, getBeforeStamp:2025-04-04 09:59:47.0, pageSize:1000
+
+2025-05-04 09:59:47,630 WARN history config cleaner successfully
+
+2025-05-04 10:08:01,710 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@ba52651 (Communications link failure
+
+The last packet successfully received from the server was 555,594 milliseconds ago. The last packet sent successfully to the server was 555,626 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 10:09:47,661 WARN clearHistoryConfig get scheduled
+
+2025-05-04 10:09:47,662 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 10:09:47,663 WARN clearConfigHistory, getBeforeStamp:2025-04-04 10:09:47.0, pageSize:1000
+
+2025-05-04 10:09:47,746 WARN history config cleaner successfully
+
+2025-05-04 10:19:47,743 WARN clearHistoryConfig get scheduled
+
+2025-05-04 10:19:47,745 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 10:19:47,745 WARN clearConfigHistory, getBeforeStamp:2025-04-04 10:19:47.0, pageSize:1000
+
+2025-05-04 10:19:47,864 WARN history config cleaner successfully
+
+2025-05-04 10:29:47,843 WARN clearHistoryConfig get scheduled
+
+2025-05-04 10:29:47,845 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 10:29:47,847 WARN clearConfigHistory, getBeforeStamp:2025-04-04 10:29:47.0, pageSize:1000
+
+2025-05-04 10:29:47,950 WARN history config cleaner successfully
+
+2025-05-04 10:48:50,679 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=14m4s439ms).
+
+2025-05-04 10:48:52,165 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@12586e99 (Communications link failure
+
+The last packet successfully received from the server was 830,394 milliseconds ago. The last packet sent successfully to the server was 830,597 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 10:48:53,010 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@7db1a372 (Communications link failure
+
+The last packet successfully received from the server was 1,026,450 milliseconds ago. The last packet sent successfully to the server was 1,026,553 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 10:49:02,169 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@610317e0 (Communications link failure
+
+The last packet successfully received from the server was 855,619 milliseconds ago. The last packet sent successfully to the server was 855,671 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 10:51:30,151 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m9s464ms).
+
+2025-05-04 10:55:01,829 WARN clearHistoryConfig get scheduled
+
+2025-05-04 10:55:01,830 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 10:55:01,831 WARN clearConfigHistory, getBeforeStamp:2025-04-04 10:55:01.0, pageSize:1000
+
+2025-05-04 10:55:01,934 WARN history config cleaner successfully
+
+2025-05-04 10:57:57,109 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@368af78e (Communications link failure
+
+The last packet successfully received from the server was 543,775 milliseconds ago. The last packet sent successfully to the server was 543,806 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 11:05:01,931 WARN clearHistoryConfig get scheduled
+
+2025-05-04 11:05:01,932 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 11:05:01,934 WARN clearConfigHistory, getBeforeStamp:2025-04-04 11:05:01.0, pageSize:1000
+
+2025-05-04 11:05:01,968 WARN history config cleaner successfully
+
+2025-05-04 11:15:01,964 WARN clearHistoryConfig get scheduled
+
+2025-05-04 11:15:01,965 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 11:15:01,967 WARN clearConfigHistory, getBeforeStamp:2025-04-04 11:15:01.0, pageSize:1000
+
+2025-05-04 11:15:02,035 WARN history config cleaner successfully
+
+2025-05-04 11:25:02,001 WARN clearHistoryConfig get scheduled
+
+2025-05-04 11:25:02,002 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 11:25:02,003 WARN clearConfigHistory, getBeforeStamp:2025-04-04 11:25:02.0, pageSize:1000
+
+2025-05-04 11:25:02,071 WARN history config cleaner successfully
+
+2025-05-04 11:28:37,461 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m37s135ms).
+
+2025-05-04 11:28:38,385 WARN HikariPool-1 - Connection com.mysql.cj.jdbc.ConnectionImpl@24013811 marked as broken because of SQLSTATE(08S01), ErrorCode(0)
+
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet successfully received from the server was 130,140 milliseconds ago. The last packet sent successfully to the server was 130,140 milliseconds ago.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+	at com.mysql.cj.jdbc.ConnectionImpl.setSessionMaxRows(ConnectionImpl.java:2379)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:966)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.springframework.jdbc.core.JdbcTemplate$1.doInPreparedStatement(JdbcTemplate.java:732)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:658)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:723)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:754)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:767)
+	at org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:889)
+	at org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:912)
+	at com.alibaba.nacos.plugin.auth.impl.persistence.extrnal.AuthExternalPaginationHelperImpl.fetchPage(AuthExternalPaginationHelperImpl.java:74)
+	at com.alibaba.nacos.plugin.auth.impl.persistence.extrnal.AuthExternalPaginationHelperImpl.fetchPage(AuthExternalPaginationHelperImpl.java:63)
+	at com.alibaba.nacos.plugin.auth.impl.persistence.ExternalUserPersistServiceImpl.getUsers(ExternalUserPersistServiceImpl.java:147)
+	at com.alibaba.nacos.plugin.auth.impl.users.NacosUserServiceDirectImpl.getUsers(NacosUserServiceDirectImpl.java:66)
+	at com.alibaba.nacos.plugin.auth.impl.users.AbstractCachedUserService.reload(AbstractCachedUserService.java:47)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.runInternal(ScheduledMethodRunnable.java:130)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.lambda$run$2(ScheduledMethodRunnable.java:124)
+	at io.micrometer.observation.Observation.observe(Observation.java:498)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:124)
+	at org.springframework.scheduling.config.Task$OutcomeTrackingRunnable.run(Task.java:85)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet successfully received from the server was 130,140 milliseconds ago. The last packet sent successfully to the server was 130,140 milliseconds ago.
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+	at com.mysql.cj.protocol.a.NativeProtocol.readMessage(NativeProtocol.java:582)
+	at com.mysql.cj.protocol.a.NativeProtocol.checkErrorMessage(NativeProtocol.java:762)
+	at com.mysql.cj.protocol.a.NativeProtocol.sendCommand(NativeProtocol.java:701)
+	at com.mysql.cj.protocol.a.NativeProtocol.sendQueryPacket(NativeProtocol.java:1050)
+	at com.mysql.cj.protocol.a.NativeProtocol.sendQueryString(NativeProtocol.java:997)
+	at com.mysql.cj.NativeSession.execSQL(NativeSession.java:658)
+	at com.mysql.cj.jdbc.ConnectionImpl.setSessionMaxRows(ConnectionImpl.java:2375)
+	... 29 common frames omitted
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at com.mysql.cj.protocol.ReadAheadInputStream.fill(ReadAheadInputStream.java:107)
+	at com.mysql.cj.protocol.ReadAheadInputStream.readFromUnderlyingStreamIfNecessary(ReadAheadInputStream.java:150)
+	at com.mysql.cj.protocol.ReadAheadInputStream.read(ReadAheadInputStream.java:180)
+	at java.base/java.io.FilterInputStream.read(FilterInputStream.java:119)
+	at com.mysql.cj.protocol.FullReadInputStream.readFully(FullReadInputStream.java:64)
+	at com.mysql.cj.protocol.a.SimplePacketReader.readHeaderLocal(SimplePacketReader.java:81)
+	at com.mysql.cj.protocol.a.SimplePacketReader.readHeader(SimplePacketReader.java:63)
+	at com.mysql.cj.protocol.a.SimplePacketReader.readHeader(SimplePacketReader.java:45)
+	at com.mysql.cj.protocol.a.TimeTrackingPacketReader.readHeader(TimeTrackingPacketReader.java:52)
+	at com.mysql.cj.protocol.a.TimeTrackingPacketReader.readHeader(TimeTrackingPacketReader.java:41)
+	at com.mysql.cj.protocol.a.MultiPacketReader.readHeader(MultiPacketReader.java:54)
+	at com.mysql.cj.protocol.a.MultiPacketReader.readHeader(MultiPacketReader.java:44)
+	at com.mysql.cj.protocol.a.NativeProtocol.readMessage(NativeProtocol.java:576)
+	... 35 common frames omitted
+2025-05-04 11:28:49,522 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@14c568d8 (Communications link failure
+
+The last packet successfully received from the server was 249,581 milliseconds ago. The last packet sent successfully to the server was 249,612 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 11:28:58,889 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@5545e8e4 (Communications link failure
+
+The last packet successfully received from the server was 258,672 milliseconds ago. The last packet sent successfully to the server was 258,704 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 11:34:05,132 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m27s672ms).
+
+2025-05-04 11:34:40,604 WARN HikariPool-1 - Connection com.mysql.cj.jdbc.ConnectionImpl@3ba3eec9 marked as broken because of SQLSTATE(08S01), ErrorCode(0)
+
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet successfully received from the server was 19,381 milliseconds ago. The last packet sent successfully to the server was 19,381 milliseconds ago.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+	at com.mysql.cj.jdbc.StatementImpl.executeQuery(StatementImpl.java:1201)
+	at com.zaxxer.hikari.pool.ProxyStatement.executeQuery(ProxyStatement.java:111)
+	at com.zaxxer.hikari.pool.HikariProxyStatement.executeQuery(HikariProxyStatement.java)
+	at org.springframework.jdbc.core.JdbcTemplate$1QueryStatementCallback.doInStatement(JdbcTemplate.java:463)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:393)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:476)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:486)
+	at org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:519)
+	at org.springframework.jdbc.core.JdbcTemplate.queryForMap(JdbcTemplate.java:513)
+	at com.alibaba.nacos.persistence.datasource.ExternalDataSourceServiceImpl$CheckDbHealthTask.run(ExternalDataSourceServiceImpl.java:286)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet successfully received from the server was 19,381 milliseconds ago. The last packet sent successfully to the server was 19,381 milliseconds ago.
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+	at com.mysql.cj.protocol.a.NativeProtocol.readMessage(NativeProtocol.java:582)
+	at com.mysql.cj.protocol.a.NativeProtocol.checkErrorMessage(NativeProtocol.java:762)
+	at com.mysql.cj.protocol.a.NativeProtocol.sendCommand(NativeProtocol.java:701)
+	at com.mysql.cj.protocol.a.NativeProtocol.sendQueryPacket(NativeProtocol.java:1050)
+	at com.mysql.cj.protocol.a.NativeProtocol.sendQueryString(NativeProtocol.java:997)
+	at com.mysql.cj.NativeSession.execSQL(NativeSession.java:658)
+	at com.mysql.cj.jdbc.StatementImpl.executeQuery(StatementImpl.java:1171)
+	... 15 common frames omitted
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at com.mysql.cj.protocol.ReadAheadInputStream.fill(ReadAheadInputStream.java:107)
+	at com.mysql.cj.protocol.ReadAheadInputStream.readFromUnderlyingStreamIfNecessary(ReadAheadInputStream.java:150)
+	at com.mysql.cj.protocol.ReadAheadInputStream.read(ReadAheadInputStream.java:180)
+	at java.base/java.io.FilterInputStream.read(FilterInputStream.java:119)
+	at com.mysql.cj.protocol.FullReadInputStream.readFully(FullReadInputStream.java:64)
+	at com.mysql.cj.protocol.a.SimplePacketReader.readHeaderLocal(SimplePacketReader.java:81)
+	at com.mysql.cj.protocol.a.SimplePacketReader.readHeader(SimplePacketReader.java:63)
+	at com.mysql.cj.protocol.a.SimplePacketReader.readHeader(SimplePacketReader.java:45)
+	at com.mysql.cj.protocol.a.TimeTrackingPacketReader.readHeader(TimeTrackingPacketReader.java:52)
+	at com.mysql.cj.protocol.a.TimeTrackingPacketReader.readHeader(TimeTrackingPacketReader.java:41)
+	at com.mysql.cj.protocol.a.MultiPacketReader.readHeader(MultiPacketReader.java:54)
+	at com.mysql.cj.protocol.a.MultiPacketReader.readHeader(MultiPacketReader.java:44)
+	at com.mysql.cj.protocol.a.NativeProtocol.readMessage(NativeProtocol.java:576)
+	... 21 common frames omitted
+2025-05-04 11:34:51,519 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=46s387ms).
+
+2025-05-04 11:42:23,204 WARN clearHistoryConfig get scheduled
+
+2025-05-04 11:42:23,206 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 11:42:23,208 WARN clearConfigHistory, getBeforeStamp:2025-04-04 11:42:23.0, pageSize:1000
+
+2025-05-04 11:42:23,304 WARN history config cleaner successfully
+
+2025-05-04 11:52:23,298 WARN clearHistoryConfig get scheduled
+
+2025-05-04 11:52:23,300 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 11:52:23,301 WARN clearConfigHistory, getBeforeStamp:2025-04-04 11:52:23.0, pageSize:1000
+
+2025-05-04 11:52:23,367 WARN history config cleaner successfully
+
+2025-05-04 11:54:52,433 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@285a3b1e (Communications link failure
+
+The last packet successfully received from the server was 990,644 milliseconds ago. The last packet sent successfully to the server was 990,672 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 11:56:51,456 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=59s729ms).
+
+2025-05-04 12:17:07,326 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@7294fb06 (Communications link failure
+
+The last packet successfully received from the server was 916,190 milliseconds ago. The last packet sent successfully to the server was 916,221 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 12:17:09,369 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@42ef8019 (Communications link failure
+
+The last packet successfully received from the server was 924,551 milliseconds ago. The last packet sent successfully to the server was 924,580 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 12:17:26,055 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m34s563ms).
+
+2025-05-04 12:21:30,417 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m4s362ms).
+
+2025-05-04 12:21:32,079 WARN clearHistoryConfig get scheduled
+
+2025-05-04 12:21:32,080 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 12:21:32,080 WARN clearConfigHistory, getBeforeStamp:2025-04-04 12:21:32.0, pageSize:1000
+
+2025-05-04 12:21:32,171 WARN history config cleaner successfully
+
+2025-05-04 12:31:32,178 WARN clearHistoryConfig get scheduled
+
+2025-05-04 12:31:32,179 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 12:31:32,180 WARN clearConfigHistory, getBeforeStamp:2025-04-04 12:31:32.0, pageSize:1000
+
+2025-05-04 12:31:32,241 WARN history config cleaner successfully
+
+2025-05-04 12:33:40,799 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@5978bf47 (Communications link failure
+
+The last packet successfully received from the server was 17,071 milliseconds ago. The last packet sent successfully to the server was 17,101 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 12:33:43,243 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@383fcfa3 (Communications link failure
+
+The last packet successfully received from the server was 995,381 milliseconds ago. The last packet sent successfully to the server was 995,412 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 12:41:32,244 WARN clearHistoryConfig get scheduled
+
+2025-05-04 12:41:32,245 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 12:41:32,246 WARN clearConfigHistory, getBeforeStamp:2025-04-04 12:41:32.0, pageSize:1000
+
+2025-05-04 12:41:42,252 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@1f43227f (Communications link failure
+
+The last packet successfully received from the server was 480,943 milliseconds ago. The last packet sent successfully to the server was 480,974 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 12:41:42,260 ERROR clearConfigHistory error : org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection
+
+2025-05-04 12:42:25,005 WARN HikariPool-1 - Connection com.mysql.cj.jdbc.ConnectionImpl@3dea5233 marked as broken because of SQLSTATE(08S01), ErrorCode(0)
+
+com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet successfully received from the server was 5,753 milliseconds ago. The last packet sent successfully to the server was 5,753 milliseconds ago.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:968)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at org.springframework.jdbc.core.JdbcTemplate$1.doInPreparedStatement(JdbcTemplate.java:732)
+	at org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:658)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:723)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:754)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:767)
+	at org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:820)
+	at com.alibaba.nacos.plugin.auth.impl.persistence.extrnal.AuthExternalPaginationHelperImpl.fetchPage(AuthExternalPaginationHelperImpl.java:101)
+	at com.alibaba.nacos.plugin.auth.impl.persistence.extrnal.AuthExternalPaginationHelperImpl.fetchPage(AuthExternalPaginationHelperImpl.java:63)
+	at com.alibaba.nacos.plugin.auth.impl.persistence.ExternalUserPersistServiceImpl.getUsers(ExternalUserPersistServiceImpl.java:147)
+	at com.alibaba.nacos.plugin.auth.impl.users.NacosUserServiceDirectImpl.getUsers(NacosUserServiceDirectImpl.java:66)
+	at com.alibaba.nacos.plugin.auth.impl.users.AbstractCachedUserService.reload(AbstractCachedUserService.java:47)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.runInternal(ScheduledMethodRunnable.java:130)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.lambda$run$2(ScheduledMethodRunnable.java:124)
+	at io.micrometer.observation.Observation.observe(Observation.java:498)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:124)
+	at org.springframework.scheduling.config.Task$OutcomeTrackingRunnable.run(Task.java:85)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:358)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet successfully received from the server was 5,753 milliseconds ago. The last packet sent successfully to the server was 5,753 milliseconds ago.
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+	at com.mysql.cj.protocol.a.NativeProtocol.readMessage(NativeProtocol.java:582)
+	at com.mysql.cj.protocol.a.NativeProtocol.checkErrorMessage(NativeProtocol.java:762)
+	at com.mysql.cj.protocol.a.NativeProtocol.sendCommand(NativeProtocol.java:701)
+	at com.mysql.cj.protocol.a.NativeProtocol.sendQueryPacket(NativeProtocol.java:1050)
+	at com.mysql.cj.NativeSession.execSQL(NativeSession.java:660)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:889)
+	... 28 common frames omitted
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at com.mysql.cj.protocol.ReadAheadInputStream.fill(ReadAheadInputStream.java:107)
+	at com.mysql.cj.protocol.ReadAheadInputStream.readFromUnderlyingStreamIfNecessary(ReadAheadInputStream.java:150)
+	at com.mysql.cj.protocol.ReadAheadInputStream.read(ReadAheadInputStream.java:180)
+	at java.base/java.io.FilterInputStream.read(FilterInputStream.java:119)
+	at com.mysql.cj.protocol.FullReadInputStream.readFully(FullReadInputStream.java:64)
+	at com.mysql.cj.protocol.a.SimplePacketReader.readHeaderLocal(SimplePacketReader.java:81)
+	at com.mysql.cj.protocol.a.SimplePacketReader.readHeader(SimplePacketReader.java:63)
+	at com.mysql.cj.protocol.a.SimplePacketReader.readHeader(SimplePacketReader.java:45)
+	at com.mysql.cj.protocol.a.TimeTrackingPacketReader.readHeader(TimeTrackingPacketReader.java:52)
+	at com.mysql.cj.protocol.a.TimeTrackingPacketReader.readHeader(TimeTrackingPacketReader.java:41)
+	at com.mysql.cj.protocol.a.MultiPacketReader.readHeader(MultiPacketReader.java:54)
+	at com.mysql.cj.protocol.a.MultiPacketReader.readHeader(MultiPacketReader.java:44)
+	at com.mysql.cj.protocol.a.NativeProtocol.readMessage(NativeProtocol.java:576)
+	... 33 common frames omitted
+2025-05-04 12:46:06,574 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m6s24ms).
+
+2025-05-04 12:46:11,242 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@294ee3e1 (Communications link failure
+
+The last packet successfully received from the server was 490,469 milliseconds ago. The last packet sent successfully to the server was 490,498 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 12:48:14,794 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m8s220ms).
+
+2025-05-04 12:54:32,817 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@3f31fcd2 (Communications link failure
+
+The last packet successfully received from the server was 500,779 milliseconds ago. The last packet sent successfully to the server was 500,808 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 12:56:56,561 WARN clearHistoryConfig get scheduled
+
+2025-05-04 12:56:56,562 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 12:56:56,563 WARN clearConfigHistory, getBeforeStamp:2025-04-04 12:56:56.0, pageSize:1000
+
+2025-05-04 12:56:56,662 WARN history config cleaner successfully
+
+2025-05-04 13:06:56,672 WARN clearHistoryConfig get scheduled
+
+2025-05-04 13:06:56,673 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 13:06:56,676 WARN clearConfigHistory, getBeforeStamp:2025-04-04 13:06:56.0, pageSize:1000
+
+2025-05-04 13:06:56,769 WARN history config cleaner successfully
+
+2025-05-04 13:16:56,726 WARN clearHistoryConfig get scheduled
+
+2025-05-04 13:16:56,727 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 13:16:56,730 WARN clearConfigHistory, getBeforeStamp:2025-04-04 13:16:56.0, pageSize:1000
+
+2025-05-04 13:16:56,827 WARN history config cleaner successfully
+
+2025-05-04 13:26:56,837 WARN clearHistoryConfig get scheduled
+
+2025-05-04 13:26:56,839 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 13:26:56,841 WARN clearConfigHistory, getBeforeStamp:2025-04-04 13:26:56.0, pageSize:1000
+
+2025-05-04 13:26:56,872 WARN history config cleaner successfully
+
+2025-05-04 13:36:56,888 WARN clearHistoryConfig get scheduled
+
+2025-05-04 13:36:56,889 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 13:36:56,891 WARN clearConfigHistory, getBeforeStamp:2025-04-04 13:36:56.0, pageSize:1000
+
+2025-05-04 13:36:56,954 WARN history config cleaner successfully
+
+2025-05-04 13:46:56,949 WARN clearHistoryConfig get scheduled
+
+2025-05-04 13:46:56,951 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 13:46:56,952 WARN clearConfigHistory, getBeforeStamp:2025-04-04 13:46:56.0, pageSize:1000
+
+2025-05-04 13:46:57,013 WARN history config cleaner successfully
+
+2025-05-04 13:56:57,016 WARN clearHistoryConfig get scheduled
+
+2025-05-04 13:56:57,018 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 13:56:57,018 WARN clearConfigHistory, getBeforeStamp:2025-04-04 13:56:57.0, pageSize:1000
+
+2025-05-04 13:56:57,110 WARN history config cleaner successfully
+
+2025-05-04 14:06:57,121 WARN clearHistoryConfig get scheduled
+
+2025-05-04 14:06:57,122 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 14:06:57,123 WARN clearConfigHistory, getBeforeStamp:2025-04-04 14:06:57.0, pageSize:1000
+
+2025-05-04 14:06:57,189 WARN history config cleaner successfully
+
+2025-05-04 14:11:08,447 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@595da9ca (Communications link failure
+
+The last packet successfully received from the server was 382,768 milliseconds ago. The last packet sent successfully to the server was 382,803 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 14:16:57,197 WARN clearHistoryConfig get scheduled
+
+2025-05-04 14:16:57,198 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 14:16:57,200 WARN clearConfigHistory, getBeforeStamp:2025-04-04 14:16:57.0, pageSize:1000
+
+2025-05-04 14:16:57,267 WARN history config cleaner successfully
+
+2025-05-04 14:21:30,078 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4b949462 (Communications link failure
+
+The last packet successfully received from the server was 16,497 milliseconds ago. The last packet sent successfully to the server was 16,528 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 14:21:33,582 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@645f568e (Communications link failure
+
+The last packet successfully received from the server was 587,908 milliseconds ago. The last packet sent successfully to the server was 587,938 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 14:26:57,274 WARN clearHistoryConfig get scheduled
+
+2025-05-04 14:26:57,275 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 14:26:57,276 WARN clearConfigHistory, getBeforeStamp:2025-04-04 14:26:57.0, pageSize:1000
+
+2025-05-04 14:26:57,342 WARN history config cleaner successfully
+
+2025-05-04 14:29:57,863 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@51e4309f (Communications link failure
+
+The last packet successfully received from the server was 20,008 milliseconds ago. The last packet sent successfully to the server was 20,038 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 14:29:59,352 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@41b20ddd (Communications link failure
+
+The last packet successfully received from the server was 508,733 milliseconds ago. The last packet sent successfully to the server was 508,766 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 14:30:09,355 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@19ea0282 (Communications link failure
+
+The last packet successfully received from the server was 518,491 milliseconds ago. The last packet sent successfully to the server was 518,521 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 14:36:57,350 WARN clearHistoryConfig get scheduled
+
+2025-05-04 14:36:57,352 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 14:36:57,354 WARN clearConfigHistory, getBeforeStamp:2025-04-04 14:36:57.0, pageSize:1000
+
+2025-05-04 14:36:57,418 WARN history config cleaner successfully
+
+2025-05-04 14:46:57,409 WARN clearHistoryConfig get scheduled
+
+2025-05-04 14:46:57,411 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 14:46:57,413 WARN clearConfigHistory, getBeforeStamp:2025-04-04 14:46:57.0, pageSize:1000
+
+2025-05-04 14:46:57,521 WARN history config cleaner successfully
+
+2025-05-04 14:52:22,456 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@5dbb3369 (Communications link failure
+
+The last packet successfully received from the server was 606,359 milliseconds ago. The last packet sent successfully to the server was 606,560 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 14:56:57,528 WARN clearHistoryConfig get scheduled
+
+2025-05-04 14:56:57,529 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 14:56:57,531 WARN clearConfigHistory, getBeforeStamp:2025-04-04 14:56:57.0, pageSize:1000
+
+2025-05-04 14:56:57,641 WARN history config cleaner successfully
+
+2025-05-04 15:06:57,581 WARN clearHistoryConfig get scheduled
+
+2025-05-04 15:06:57,583 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 15:06:57,585 WARN clearConfigHistory, getBeforeStamp:2025-04-04 15:06:57.0, pageSize:1000
+
+2025-05-04 15:06:57,684 WARN history config cleaner successfully
+
+2025-05-04 15:16:57,680 WARN clearHistoryConfig get scheduled
+
+2025-05-04 15:16:57,684 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 15:16:57,687 WARN clearConfigHistory, getBeforeStamp:2025-04-04 15:16:57.0, pageSize:1000
+
+2025-05-04 15:16:57,719 WARN history config cleaner successfully
+
+2025-05-04 15:18:58,660 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@3d726d50 (Communications link failure
+
+The last packet successfully received from the server was 252,542 milliseconds ago. The last packet sent successfully to the server was 252,572 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 15:20:59,959 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@2ee8316c (Communications link failure
+
+The last packet successfully received from the server was 252,380 milliseconds ago. The last packet sent successfully to the server was 252,414 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 15:26:57,720 WARN clearHistoryConfig get scheduled
+
+2025-05-04 15:26:57,721 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 15:26:57,722 WARN clearConfigHistory, getBeforeStamp:2025-04-04 15:26:57.0, pageSize:1000
+
+2025-05-04 15:26:57,825 WARN history config cleaner successfully
+
+2025-05-04 15:36:57,826 WARN clearHistoryConfig get scheduled
+
+2025-05-04 15:36:57,827 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 15:36:57,828 WARN clearConfigHistory, getBeforeStamp:2025-04-04 15:36:57.0, pageSize:1000
+
+2025-05-04 15:36:57,894 WARN history config cleaner successfully
+
+2025-05-04 15:46:57,934 WARN clearHistoryConfig get scheduled
+
+2025-05-04 15:46:57,936 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 15:46:57,937 WARN clearConfigHistory, getBeforeStamp:2025-04-04 15:46:57.0, pageSize:1000
+
+2025-05-04 15:46:58,042 WARN history config cleaner successfully
+
+2025-05-04 15:56:58,047 WARN clearHistoryConfig get scheduled
+
+2025-05-04 15:56:58,048 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 15:56:58,048 WARN clearConfigHistory, getBeforeStamp:2025-04-04 15:56:58.0, pageSize:1000
+
+2025-05-04 15:56:58,147 WARN history config cleaner successfully
+
+2025-05-04 15:57:08,133 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@5d02f305 (Communications link failure
+
+The last packet successfully received from the server was 337,702 milliseconds ago. The last packet sent successfully to the server was 337,733 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 16:06:58,176 WARN clearHistoryConfig get scheduled
+
+2025-05-04 16:06:58,177 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 16:06:58,179 WARN clearConfigHistory, getBeforeStamp:2025-04-04 16:06:58.0, pageSize:1000
+
+2025-05-04 16:06:58,276 WARN history config cleaner successfully
+
+2025-05-04 16:16:58,277 WARN clearHistoryConfig get scheduled
+
+2025-05-04 16:16:58,279 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 16:16:58,283 WARN clearConfigHistory, getBeforeStamp:2025-04-04 16:16:58.0, pageSize:1000
+
+2025-05-04 16:16:58,349 WARN history config cleaner successfully
+
+2025-05-04 16:18:53,190 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4ccba0dc (Communications link failure
+
+The last packet successfully received from the server was 576,569 milliseconds ago. The last packet sent successfully to the server was 576,600 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 16:26:58,359 WARN clearHistoryConfig get scheduled
+
+2025-05-04 16:26:58,360 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 16:26:58,362 WARN clearConfigHistory, getBeforeStamp:2025-04-04 16:26:58.0, pageSize:1000
+
+2025-05-04 16:26:58,405 WARN history config cleaner successfully
+
+2025-05-04 16:34:42,466 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@6a3419d1 (Communications link failure
+
+The last packet successfully received from the server was 625,721 milliseconds ago. The last packet sent successfully to the server was 625,752 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 16:36:58,454 WARN clearHistoryConfig get scheduled
+
+2025-05-04 16:36:58,455 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 16:36:58,456 WARN clearConfigHistory, getBeforeStamp:2025-04-04 16:36:58.0, pageSize:1000
+
+2025-05-04 16:36:58,557 WARN history config cleaner successfully
+
+2025-05-04 16:46:58,543 WARN clearHistoryConfig get scheduled
+
+2025-05-04 16:46:58,546 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 16:46:58,548 WARN clearConfigHistory, getBeforeStamp:2025-04-04 16:46:58.0, pageSize:1000
+
+2025-05-04 16:46:58,649 WARN history config cleaner successfully
+
+2025-05-04 16:56:58,649 WARN clearHistoryConfig get scheduled
+
+2025-05-04 16:56:58,651 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 16:56:58,654 WARN clearConfigHistory, getBeforeStamp:2025-04-04 16:56:58.0, pageSize:1000
+
+2025-05-04 16:56:58,753 WARN history config cleaner successfully
+
+2025-05-04 17:06:58,774 WARN clearHistoryConfig get scheduled
+
+2025-05-04 17:06:58,775 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 17:06:58,780 WARN clearConfigHistory, getBeforeStamp:2025-04-04 17:06:58.0, pageSize:1000
+
+2025-05-04 17:07:08,790 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@6700142f (Communications link failure
+
+The last packet successfully received from the server was 501,765 milliseconds ago. The last packet sent successfully to the server was 501,796 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 17:07:08,808 ERROR clearConfigHistory error : org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection
+
+2025-05-04 17:17:08,813 WARN clearHistoryConfig get scheduled
+
+2025-05-04 17:17:08,813 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 17:17:08,814 WARN clearConfigHistory, getBeforeStamp:2025-04-04 17:17:08.0, pageSize:1000
+
+2025-05-04 17:17:08,881 WARN history config cleaner successfully
+
+2025-05-04 17:18:39,870 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@1d171c35 (Communications link failure
+
+The last packet successfully received from the server was 690,782 milliseconds ago. The last packet sent successfully to the server was 690,814 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 17:27:08,890 WARN clearHistoryConfig get scheduled
+
+2025-05-04 17:27:08,890 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 17:27:08,890 WARN clearConfigHistory, getBeforeStamp:2025-04-04 17:27:08.0, pageSize:1000
+
+2025-05-04 17:27:08,951 WARN history config cleaner successfully
+
+2025-05-04 17:29:26,780 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@37f41bab (Communications link failure
+
+The last packet successfully received from the server was 644,817 milliseconds ago. The last packet sent successfully to the server was 644,848 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 17:37:08,909 WARN clearHistoryConfig get scheduled
+
+2025-05-04 17:37:08,911 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 17:37:08,914 WARN clearConfigHistory, getBeforeStamp:2025-04-04 17:37:08.0, pageSize:1000
+
+2025-05-04 17:37:09,014 WARN history config cleaner successfully
+
+2025-05-04 17:47:09,019 WARN clearHistoryConfig get scheduled
+
+2025-05-04 17:47:09,020 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 17:47:09,022 WARN clearConfigHistory, getBeforeStamp:2025-04-04 17:47:09.0, pageSize:1000
+
+2025-05-04 17:47:09,118 WARN history config cleaner successfully
+
+2025-05-04 18:07:38,870 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@53ba614c (Communications link failure
+
+The last packet successfully received from the server was 950,075 milliseconds ago. The last packet sent successfully to the server was 950,110 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 18:07:43,999 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@449d3030 (Communications link failure
+
+The last packet successfully received from the server was 950,717 milliseconds ago. The last packet sent successfully to the server was 950,747 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 18:07:47,139 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m80ms).
+
+2025-05-04 18:07:54,014 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@15014b46 (Communications link failure
+
+The last packet successfully received from the server was 1,116,632 milliseconds ago. The last packet sent successfully to the server was 1,116,667 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 18:24:31,354 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@7dc58c9d (Communications link failure
+
+The last packet successfully received from the server was 977,002 milliseconds ago. The last packet sent successfully to the server was 977,039 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 18:24:36,430 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4924b1a6 (Communications link failure
+
+The last packet successfully received from the server was 977,161 milliseconds ago. The last packet sent successfully to the server was 977,199 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 18:24:44,311 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m27s157ms).
+
+2025-05-04 18:41:07,289 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m22s978ms).
+
+2025-05-04 18:41:19,637 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@b41fc1b (Communications link failure
+
+The last packet successfully received from the server was 972,983 milliseconds ago. The last packet sent successfully to the server was 973,034 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 18:41:19,718 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@74b56be7 (Communications link failure
+
+The last packet successfully received from the server was 977,267 milliseconds ago. The last packet sent successfully to the server was 977,323 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 18:58:03,106 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m25s819ms).
+
+2025-05-04 18:58:10,831 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@28313e91 (Communications link failure
+
+The last packet successfully received from the server was 970,587 milliseconds ago. The last packet sent successfully to the server was 970,623 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 18:58:16,058 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@75cea8d2 (Communications link failure
+
+The last packet successfully received from the server was 1,015,759 milliseconds ago. The last packet sent successfully to the server was 1,015,792 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 19:14:39,883 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@7fe9500 (Communications link failure
+
+The last packet successfully received from the server was 963,640 milliseconds ago. The last packet sent successfully to the server was 963,674 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 19:14:46,740 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m13s637ms).
+
+2025-05-04 19:14:49,899 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@5ecfad7 (Communications link failure
+
+The last packet successfully received from the server was 968,367 milliseconds ago. The last packet sent successfully to the server was 968,398 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 19:31:34,289 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@548a1495 (Communications link failure
+
+The last packet successfully received from the server was 988,756 milliseconds ago. The last packet sent successfully to the server was 988,786 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 19:31:34,343 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4f7dd443 (Communications link failure
+
+The last packet successfully received from the server was 984,218 milliseconds ago. The last packet sent successfully to the server was 984,254 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 19:31:44,293 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@42b249a3 (Communications link failure
+
+The last packet successfully received from the server was 1,013,859 milliseconds ago. The last packet sent successfully to the server was 1,013,940 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 19:31:50,957 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m34s214ms).
+
+2025-05-04 19:32:12,935 WARN clearHistoryConfig get scheduled
+
+2025-05-04 19:32:12,936 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 19:32:12,937 WARN clearConfigHistory, getBeforeStamp:2025-04-04 19:32:12.0, pageSize:1000
+
+2025-05-04 19:32:13,060 WARN history config cleaner successfully
+
+2025-05-04 19:38:05,281 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@54ce8219 (Communications link failure
+
+The last packet successfully received from the server was 345,426 milliseconds ago. The last packet sent successfully to the server was 345,463 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 19:38:10,496 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@18c7181c (Communications link failure
+
+The last packet successfully received from the server was 345,438 milliseconds ago. The last packet sent successfully to the server was 345,678 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 19:38:16,400 WARN HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m55s435ms).
+
+2025-05-04 19:47:38,484 WARN clearHistoryConfig get scheduled
+
+2025-05-04 19:47:38,485 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 19:47:38,488 WARN clearConfigHistory, getBeforeStamp:2025-04-04 19:47:38.0, pageSize:1000
+
+2025-05-04 19:47:38,591 WARN history config cleaner successfully
+
+2025-05-04 19:57:38,587 WARN clearHistoryConfig get scheduled
+
+2025-05-04 19:57:38,589 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 19:57:38,591 WARN clearConfigHistory, getBeforeStamp:2025-04-04 19:57:38.0, pageSize:1000
+
+2025-05-04 19:57:38,658 WARN history config cleaner successfully
+
+2025-05-04 20:07:38,656 WARN clearHistoryConfig get scheduled
+
+2025-05-04 20:07:38,656 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 20:07:38,657 WARN clearConfigHistory, getBeforeStamp:2025-04-04 20:07:38.0, pageSize:1000
+
+2025-05-04 20:07:38,719 WARN history config cleaner successfully
+
+2025-05-04 20:17:38,725 WARN clearHistoryConfig get scheduled
+
+2025-05-04 20:17:38,727 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 20:17:38,728 WARN clearConfigHistory, getBeforeStamp:2025-04-04 20:17:38.0, pageSize:1000
+
+2025-05-04 20:17:38,832 WARN history config cleaner successfully
+
+2025-05-04 20:27:38,906 WARN clearHistoryConfig get scheduled
+
+2025-05-04 20:27:38,910 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 20:27:38,913 WARN clearConfigHistory, getBeforeStamp:2025-04-04 20:27:38.0, pageSize:1000
+
+2025-05-04 20:27:39,014 WARN history config cleaner successfully
+
+2025-05-04 20:37:39,018 WARN clearHistoryConfig get scheduled
+
+2025-05-04 20:37:39,019 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 20:37:39,020 WARN clearConfigHistory, getBeforeStamp:2025-04-04 20:37:39.0, pageSize:1000
+
+2025-05-04 20:37:39,053 WARN history config cleaner successfully
+
+2025-05-04 20:47:39,056 WARN clearHistoryConfig get scheduled
+
+2025-05-04 20:47:39,058 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 20:47:39,059 WARN clearConfigHistory, getBeforeStamp:2025-04-04 20:47:39.0, pageSize:1000
+
+2025-05-04 20:47:39,156 WARN history config cleaner successfully
+
+2025-05-04 20:57:39,114 WARN clearHistoryConfig get scheduled
+
+2025-05-04 20:57:39,116 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 20:57:39,118 WARN clearConfigHistory, getBeforeStamp:2025-04-04 20:57:39.0, pageSize:1000
+
+2025-05-04 20:57:39,200 WARN history config cleaner successfully
+
+2025-05-04 20:59:41,899 WARN HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@1a3f5678 (Communications link failure
+
+The last packet successfully received from the server was 1,194,666 milliseconds ago. The last packet sent successfully to the server was 1,194,697 milliseconds ago.). Possibly consider using a shorter maxLifetime value.
+
+2025-05-04 21:07:39,218 WARN clearHistoryConfig get scheduled
+
+2025-05-04 21:07:39,219 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 21:07:39,221 WARN clearConfigHistory, getBeforeStamp:2025-04-04 21:07:39.0, pageSize:1000
+
+2025-05-04 21:07:39,319 WARN history config cleaner successfully
+
+2025-05-04 21:17:39,319 WARN clearHistoryConfig get scheduled
+
+2025-05-04 21:17:39,321 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 21:17:39,322 WARN clearConfigHistory, getBeforeStamp:2025-04-04 21:17:39.0, pageSize:1000
+
+2025-05-04 21:17:39,389 WARN history config cleaner successfully
+
+2025-05-04 21:27:39,363 WARN clearHistoryConfig get scheduled
+
+2025-05-04 21:27:39,365 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 21:27:39,367 WARN clearConfigHistory, getBeforeStamp:2025-04-04 21:27:39.0, pageSize:1000
+
+2025-05-04 21:27:39,499 WARN history config cleaner successfully
+
+2025-05-04 21:37:39,448 WARN clearHistoryConfig get scheduled
+
+2025-05-04 21:37:39,449 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 21:37:39,451 WARN clearConfigHistory, getBeforeStamp:2025-04-04 21:37:39.0, pageSize:1000
+
+2025-05-04 21:37:39,544 WARN history config cleaner successfully
+
+2025-05-04 21:47:39,542 WARN clearHistoryConfig get scheduled
+
+2025-05-04 21:47:39,543 WARN clearHistoryConfig is enable in current context, try to run cleaner
+
+2025-05-04 21:47:39,544 WARN clearConfigHistory, getBeforeStamp:2025-04-04 21:47:39.0, pageSize:1000
+
+2025-05-04 21:47:39,624 WARN history config cleaner successfully
+

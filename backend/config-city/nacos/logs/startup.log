@@ -1,0 +1,436 @@
+/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin/java   -server  -Xms2g -Xmx2g -Xmn1g -XX:MetaspaceSize=128m -XX:MaxMetaspaceSize=320m -XX:-OmitStackTraceInFastThrow -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/java_heapdump.hprof -XX:-UseLargePages -Dnacos.member.list= -Xlog:gc*:file=/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/nacos_gc.log:time,tags:filecount=10,filesize=100m -Dnacos.deployment.type=merged -Dloader.path=/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/plugins,/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/plugins/health,/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/plugins/cmdb,/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/plugins/selector -Dnacos.home=/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos -jar /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar  --spring.config.additional-location=file:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/conf/ --logging.config=/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/conf/nacos-logback.xml --server.max-http-header-size=524288
+12:04:04,333 |-INFO in ch.qos.logback.classic.LoggerContext[default] - This is logback-classic version 1.5.12
+12:04:04,335 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - Here is a list of configurators discovered as a service, by rank: 
+12:04:04,335 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 -   org.springframework.boot.logging.logback.RootLogLevelConfigurator
+12:04:04,335 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - They will be invoked in order until ExecutionStatus.DO_NOT_INVOKE_NEXT_IF_ANY is returned.
+12:04:04,335 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - Constructed configurator of type class org.springframework.boot.logging.logback.RootLogLevelConfigurator
+12:04:04,338 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - org.springframework.boot.logging.logback.RootLogLevelConfigurator.configure() call lasted 0 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+12:04:04,338 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - Trying to configure with ch.qos.logback.classic.joran.SerializedModelConfigurator
+12:04:04,339 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - Constructed configurator of type class ch.qos.logback.classic.joran.SerializedModelConfigurator
+12:04:04,340 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.scmo]
+12:04:04,340 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.scmo]
+12:04:04,340 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - ch.qos.logback.classic.joran.SerializedModelConfigurator.configure() call lasted 1 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+12:04:04,340 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - Trying to configure with ch.qos.logback.classic.util.DefaultJoranConfigurator
+12:04:04,340 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - Constructed configurator of type class ch.qos.logback.classic.util.DefaultJoranConfigurator
+12:04:04,341 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
+12:04:04,341 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.xml]
+12:04:04,341 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - ch.qos.logback.classic.util.DefaultJoranConfigurator.configure() call lasted 1 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+12:04:04,341 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - Trying to configure with ch.qos.logback.classic.BasicConfigurator
+12:04:04,342 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - Constructed configurator of type class ch.qos.logback.classic.BasicConfigurator
+12:04:04,342 |-INFO in ch.qos.logback.classic.BasicConfigurator@2783717b - Setting up default configuration.
+12:04:04,353 |-INFO in ch.qos.logback.classic.util.ContextInitializer@75e01201 - ch.qos.logback.classic.BasicConfigurator.configure() call lasted 11 milliseconds. ExecutionStatus=NEUTRAL
+12:04:04,579 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - <level> element is deprecated. Near [level] on line 712
+12:04:04,579 |-WARN in ch.qos.logback.classic.joran.action.LevelAction - Please use "level" attribute within <logger> or <root> elements instead.
+12:04:04,594 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs" substituted for "${logPath}"
+12:04:04,595 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Registering a new ReconfigureOnChangeTask ReconfigureOnChangeTask(born:1747022644595)
+12:04:04,596 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Will scan for changes in [ConfigurationWatchList(mainURL=file:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/conf/nacos-logback.xml, fileWatchList={/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/conf/nacos-logback.xml}, urlWatchList=[})] 
+12:04:04,596 |-INFO in ch.qos.logback.classic.model.processor.ConfigurationModelHandlerFull - Setting ReconfigureOnChangeTask scanning period to 10 seconds
+12:04:04,597 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [cmdb-main]
+12:04:04,597 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+12:04:04,600 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/cmdb-main.log" substituted for "${nacos.home}/logs/cmdb-main.log"
+12:04:04,603 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/cmdb-main.log.%d{yyyy-MM-dd}.%i" substituted for "${nacos.home}/logs/cmdb-main.log.%d{yyyy-MM-dd}.%i"
+12:04:04,603 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@1244880808 - setting totalSizeCap to 7 GB
+12:04:04,604 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@1244880808 - Archive files will be limited to [2 GB] each.
+12:04:04,607 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@1244880808 - No compression will be used
+12:04:04,607 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@1244880808 - Will use the pattern /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/cmdb-main.log.%d{yyyy-MM-dd}.%i for the active file
+12:04:04,616 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@3f363cf5 - The date pattern is 'yyyy-MM-dd' from file name pattern '/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/cmdb-main.log.%d{yyyy-MM-dd}.%i'.
+12:04:04,616 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@3f363cf5 - Roll-over at midnight.
+12:04:04,619 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@3f363cf5 - Setting initial period to 2025-04-29T13:48:40.919Z
+12:04:04,620 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@1244880808 - Cleaning on start up
+12:04:04,620 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - first clean up after appender initialization
+12:04:04,620 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - Multiple periods, i.e. 32 periods, seem to have elapsed. This is expected at application start.
+12:04:04,620 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+12:04:04,625 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[cmdb-main] - Active log file name: /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/cmdb-main.log
+12:04:04,626 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[cmdb-main] - Setting currentFileLength to 0 for /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/cmdb-main.log
+12:04:04,626 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[cmdb-main] - File property is set to [/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/cmdb-main.log]
+12:04:04,626 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [CONSOLE]
+12:04:04,626 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+12:04:04,626 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+12:04:04,626 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - No removal attempts were made.
+12:04:04,626 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [naming-server]
+12:04:04,626 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+12:04:04,626 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-server.log" substituted for "${LOG_HOME}/naming-server.log"
+12:04:04,627 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-server.log.%d{yyyy-MM-dd}.%i" substituted for "${LOG_HOME}/naming-server.log.%d{yyyy-MM-dd}.%i"
+12:04:04,627 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@58890945 - setting totalSizeCap to 7 GB
+12:04:04,627 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@58890945 - Archive files will be limited to [1 GB] each.
+12:04:04,627 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@58890945 - No compression will be used
+12:04:04,627 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@58890945 - Will use the pattern /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-server.log.%d{yyyy-MM-dd}.%i for the active file
+12:04:04,627 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@4baf352a - The date pattern is 'yyyy-MM-dd' from file name pattern '/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-server.log.%d{yyyy-MM-dd}.%i'.
+12:04:04,627 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@4baf352a - Roll-over at midnight.
+12:04:04,627 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@4baf352a - Setting initial period to 2025-04-29T13:57:33.825Z
+12:04:04,627 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@58890945 - Cleaning on start up
+12:04:04,627 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - first clean up after appender initialization
+12:04:04,627 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+12:04:04,627 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - Multiple periods, i.e. 32 periods, seem to have elapsed. This is expected at application start.
+12:04:04,627 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[naming-server] - Active log file name: /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-server.log
+12:04:04,627 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[naming-server] - Setting currentFileLength to 7665 for /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-server.log
+12:04:04,628 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[naming-server] - File property is set to [/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-server.log]
+12:04:04,628 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [async-naming-server]
+12:04:04,628 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+12:04:04,628 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [naming-server] to ch.qos.logback.classic.AsyncAppender[async-naming-server]
+12:04:04,628 |-INFO in ch.qos.logback.classic.AsyncAppender[async-naming-server] - Attaching appender named [naming-server] to AsyncAppender.
+12:04:04,628 |-INFO in ch.qos.logback.classic.AsyncAppender[async-naming-server] - Setting discardingThreshold to 0
+12:04:04,628 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [naming-raft]
+12:04:04,628 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+12:04:04,629 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-raft.log" substituted for "${LOG_HOME}/naming-raft.log"
+12:04:04,629 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-raft.log.%d{yyyy-MM-dd}.%i" substituted for "${LOG_HOME}/naming-raft.log.%d{yyyy-MM-dd}.%i"
+12:04:04,629 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@464649704 - setting totalSizeCap to 3 GB
+12:04:04,629 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@464649704 - Archive files will be limited to [1 GB] each.
+12:04:04,629 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@464649704 - No compression will be used
+12:04:04,629 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@464649704 - Will use the pattern /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-raft.log.%d{yyyy-MM-dd}.%i for the active file
+12:04:04,629 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@15eebbff - The date pattern is 'yyyy-MM-dd' from file name pattern '/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-raft.log.%d{yyyy-MM-dd}.%i'.
+12:04:04,629 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@15eebbff - Roll-over at midnight.
+12:04:04,629 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@15eebbff - Setting initial period to 2025-04-29T13:48:40.922Z
+12:04:04,629 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@464649704 - Cleaning on start up
+12:04:04,629 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - first clean up after appender initialization
+12:04:04,629 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+12:04:04,629 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - Multiple periods, i.e. 32 periods, seem to have elapsed. This is expected at application start.
+12:04:04,630 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[naming-raft] - Active log file name: /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-raft.log
+12:04:04,630 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[naming-raft] - Setting currentFileLength to 0 for /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-raft.log
+12:04:04,630 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[naming-raft] - File property is set to [/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-raft.log]
+12:04:04,630 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [async-naming-raft]
+12:04:04,630 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+12:04:04,630 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [naming-raft] to ch.qos.logback.classic.AsyncAppender[async-naming-raft]
+12:04:04,630 |-INFO in ch.qos.logback.classic.AsyncAppender[async-naming-raft] - Attaching appender named [naming-raft] to AsyncAppender.
+12:04:04,630 |-INFO in ch.qos.logback.classic.AsyncAppender[async-naming-raft] - Setting discardingThreshold to 0
+12:04:04,630 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [naming-distro]
+12:04:04,630 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+12:04:04,630 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-distro.log" substituted for "${LOG_HOME}/naming-distro.log"
+12:04:04,630 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-distro.log.%d{yyyy-MM-dd}.%i" substituted for "${LOG_HOME}/naming-distro.log.%d{yyyy-MM-dd}.%i"
+12:04:04,630 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@36531985 - setting totalSizeCap to 3 GB
+12:04:04,630 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@36531985 - Archive files will be limited to [1 GB] each.
+12:04:04,630 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@36531985 - No compression will be used
+12:04:04,630 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@36531985 - Will use the pattern /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-distro.log.%d{yyyy-MM-dd}.%i for the active file
+12:04:04,631 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@30990c1b - The date pattern is 'yyyy-MM-dd' from file name pattern '/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-distro.log.%d{yyyy-MM-dd}.%i'.
+12:04:04,631 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@30990c1b - Roll-over at midnight.
+12:04:04,631 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@30990c1b - Setting initial period to 2025-04-29T13:48:40.923Z
+12:04:04,631 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@36531985 - Cleaning on start up
+12:04:04,631 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+12:04:04,631 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - first clean up after appender initialization
+12:04:04,631 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - Multiple periods, i.e. 32 periods, seem to have elapsed. This is expected at application start.
+12:04:04,631 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[naming-distro] - Active log file name: /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-distro.log
+12:04:04,631 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[naming-distro] - Setting currentFileLength to 0 for /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-distro.log
+12:04:04,631 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[naming-distro] - File property is set to [/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-distro.log]
+12:04:04,631 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [async-naming-distro]
+12:04:04,631 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+12:04:04,631 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [naming-distro] to ch.qos.logback.classic.AsyncAppender[async-naming-distro]
+12:04:04,631 |-INFO in ch.qos.logback.classic.AsyncAppender[async-naming-distro] - Attaching appender named [naming-distro] to AsyncAppender.
+12:04:04,631 |-INFO in ch.qos.logback.classic.AsyncAppender[async-naming-distro] - Setting discardingThreshold to 0
+12:04:04,631 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [naming-event]
+12:04:04,631 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+12:04:04,631 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-event.log" substituted for "${LOG_HOME}/naming-event.log"
+12:04:04,632 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-event.log.%d{yyyy-MM-dd}.%i" substituted for "${LOG_HOME}/naming-event.log.%d{yyyy-MM-dd}.%i"
+12:04:04,632 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@609483101 - setting totalSizeCap to 3 GB
+12:04:04,632 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@609483101 - Archive files will be limited to [1 GB] each.
+12:04:04,632 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@609483101 - No compression will be used
+12:04:04,632 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@609483101 - Will use the pattern /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-event.log.%d{yyyy-MM-dd}.%i for the active file
+12:04:04,632 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@44828f6b - The date pattern is 'yyyy-MM-dd' from file name pattern '/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-event.log.%d{yyyy-MM-dd}.%i'.
+12:04:04,632 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@44828f6b - Roll-over at midnight.
+12:04:04,632 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@44828f6b - Setting initial period to 2025-04-29T13:48:40.925Z
+12:04:04,633 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@609483101 - Cleaning on start up
+12:04:04,633 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - first clean up after appender initialization
+12:04:04,633 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - Multiple periods, i.e. 32 periods, seem to have elapsed. This is expected at application start.
+12:04:04,633 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+12:04:04,633 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[naming-event] - Active log file name: /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-event.log
+12:04:04,633 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[naming-event] - Setting currentFileLength to 0 for /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-event.log
+12:04:04,633 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[naming-event] - File property is set to [/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-event.log]
+12:04:04,633 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [async-naming-event]
+12:04:04,633 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+12:04:04,634 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [naming-event] to ch.qos.logback.classic.AsyncAppender[async-naming-event]
+12:04:04,634 |-INFO in ch.qos.logback.classic.AsyncAppender[async-naming-event] - Attaching appender named [naming-event] to AsyncAppender.
+12:04:04,634 |-INFO in ch.qos.logback.classic.AsyncAppender[async-naming-event] - Setting discardingThreshold to 0
+12:04:04,634 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [naming-push]
+12:04:04,634 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+12:04:04,634 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-push.log" substituted for "${LOG_HOME}/naming-push.log"
+12:04:04,634 |-INFO in ch.qos.logback.core.model.processor.ModelInterpretationContext@76f7d241 - value "/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-push.log.%d{yyyy-MM-dd}.%i" substituted for "${LOG_HOME}/naming-push.log.%d{yyyy-MM-dd}.%i"
+12:04:04,634 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@767436045 - setting totalSizeCap to 3 GB
+12:04:04,634 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@767436045 - Archive files will be limited to [1 GB] each.
+12:04:04,634 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@767436045 - No compression will be used
+12:04:04,634 |-INFO in c.q.l.core.rolling.SizeAndTimeBasedRollingPolicy@767436045 - Will use the pattern /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-push.log.%d{yyyy-MM-dd}.%i for the active file
+12:04:04,634 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@553f1d75 - The date pattern is 'yyyy-MM-dd' from file name pattern '/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/naming-push.log.%d{yyyy-MM-dd}.%i'.
+12:04:04,634 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFileNamingAndTriggeringPolicy@553f1d75 - Roll-over at midnight.
+12:04:04,673 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[k8s-sync-main] - Setting currentFileLength to 62 for /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/k8s-sync-main.log
+12:04:04,673 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[k8s-sync-main] - File property is set to [/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/k8s-sync-main.log]
+12:04:04,673 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.address.main] to INFO
+12:04:04,673 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - deleting /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/nacos-persistence.log.2025-04-29.0
+12:04:04,673 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.address.main] onto the JUL framework
+12:04:04,673 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.address.main] to false
+12:04:04,673 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [nacos-address] to Logger[com.alibaba.nacos.address.main]
+12:04:04,673 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.cmdb.main] to INFO
+12:04:04,673 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.cmdb.main] onto the JUL framework
+12:04:04,673 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.cmdb.main] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [cmdb-main] to Logger[com.alibaba.nacos.cmdb.main]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.core.remote] to DEBUG
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating DEBUG level on Logger[com.alibaba.nacos.core.remote] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.core.remote] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [remote] to Logger[com.alibaba.nacos.core.remote]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.core.remote.push] to DEBUG
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating DEBUG level on Logger[com.alibaba.nacos.core.remote.push] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.core.remote.push] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [remote-push] to Logger[com.alibaba.nacos.core.remote.push]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.core.remote.digest] to DEBUG
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating DEBUG level on Logger[com.alibaba.nacos.core.remote.digest] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.core.remote.digest] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [remote-digest] to Logger[com.alibaba.nacos.core.remote.digest]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.plugin.control] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.plugin.control] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.plugin.control] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [plugin-control] to Logger[com.alibaba.nacos.plugin.control]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.plugin.control.tps] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.plugin.control.tps] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.plugin.control.tps] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [plugin-control-tps] to Logger[com.alibaba.nacos.plugin.control.tps]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.plugin.control.connection] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.plugin.control.connection] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.plugin.control.connection] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [plugin-control-connection] to Logger[com.alibaba.nacos.plugin.control.connection]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.naming.main] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.naming.main] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.naming.main] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [async-naming-server] to Logger[com.alibaba.nacos.naming.main]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.naming.raft] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.naming.raft] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.naming.raft] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [async-naming-raft] to Logger[com.alibaba.nacos.naming.raft]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.naming.distro] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.naming.distro] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.naming.distro] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [async-naming-distro] to Logger[com.alibaba.nacos.naming.distro]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.naming.event] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.naming.event] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.naming.event] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [async-naming-event] to Logger[com.alibaba.nacos.naming.event]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.naming.push] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.naming.push] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.naming.push] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [naming-push] to Logger[com.alibaba.nacos.naming.push]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.naming.rt] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.naming.rt] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.naming.rt] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [naming-rt] to Logger[com.alibaba.nacos.naming.rt]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.naming.performance] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.naming.performance] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.naming.performance] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [naming-performance] to Logger[com.alibaba.nacos.naming.performance]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.config.dumpLog] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.config.dumpLog] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.config.dumpLog] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [dumpFile] to Logger[com.alibaba.nacos.config.dumpLog]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.config.pullLog] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.config.pullLog] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.config.pullLog] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [pullFile] to Logger[com.alibaba.nacos.config.pullLog]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.config.pullCheckLog] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.config.pullCheckLog] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.config.pullCheckLog] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [pullCheckFile] to Logger[com.alibaba.nacos.config.pullCheckLog]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.config.fatal] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.config.fatal] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.config.fatal] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [fatalFile] to Logger[com.alibaba.nacos.config.fatal]
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.config.monitorLog] to INFO
+12:04:04,674 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.config.monitorLog] onto the JUL framework
+12:04:04,674 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.config.monitorLog] to false
+12:04:04,674 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [memoryFile] to Logger[com.alibaba.nacos.config.monitorLog]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.config.clientLog] to INFO
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.config.clientLog] onto the JUL framework
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.config.clientLog] to false
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [clientLog] to Logger[com.alibaba.nacos.config.clientLog]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.config.notifyLog] to INFO
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.config.notifyLog] onto the JUL framework
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.config.notifyLog] to false
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [notifyLog] to Logger[com.alibaba.nacos.config.notifyLog]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.config.traceLog] to INFO
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.config.traceLog] onto the JUL framework
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.config.traceLog] to false
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [traceLog] to Logger[com.alibaba.nacos.config.traceLog]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.config.startLog] to INFO
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.config.startLog] onto the JUL framework
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.config.startLog] to false
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [startLog] to Logger[com.alibaba.nacos.config.startLog]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.istio.main] to DEBUG
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating DEBUG level on Logger[com.alibaba.nacos.istio.main] onto the JUL framework
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.istio.main] to false
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [istio-main] to Logger[com.alibaba.nacos.istio.main]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.core.auth] to DEBUG
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating DEBUG level on Logger[com.alibaba.nacos.core.auth] onto the JUL framework
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.core.auth] to false
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [core-auth] to Logger[com.alibaba.nacos.core.auth]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.k8s.sync.main] to false
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating DEBUG level on Logger[com.alibaba.nacos.k8s.sync.main] onto the JUL framework
+12:04:04,675 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - No removal attempts were made.
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LevelModelHandler - com.alibaba.nacos.k8s.sync.main level set to DEBUG
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [k8s-sync-main] to Logger[com.alibaba.nacos.k8s.sync.main]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.core.protocol.raft] to INFO
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.core.protocol.raft] onto the JUL framework
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.core.protocol.raft] to false
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [protocol-raft] to Logger[com.alibaba.nacos.core.protocol.raft]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alipay.sofa.jraft] to INFO
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alipay.sofa.jraft] onto the JUL framework
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alipay.sofa.jraft] to false
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [alipay-jraft] to Logger[com.alipay.sofa.jraft]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.core.protocol.distro] to INFO
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.core.protocol.distro] onto the JUL framework
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.core.protocol.distro] to false
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [protocol-distro] to Logger[com.alibaba.nacos.core.protocol.distro]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.core.cluster] to INFO
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.core.cluster] onto the JUL framework
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.core.cluster] to false
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [nacos-cluster] to Logger[com.alibaba.nacos.core.cluster]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.persistence] to INFO
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.persistence] onto the JUL framework
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting additivity of logger [com.alibaba.nacos.persistence] to false
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [nacos-persistence] to Logger[com.alibaba.nacos.persistence]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.core.listener.StartingApplicationListener] to INFO
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.core.listener.StartingApplicationListener] onto the JUL framework
+12:04:04,675 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [CONSOLE] to Logger[com.alibaba.nacos.core.listener.StartingApplicationListener]
+12:04:04,675 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.common.notify.NotifyCenter] to INFO
+12:04:04,675 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.common.notify.NotifyCenter] onto the JUL framework
+12:04:04,676 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [CONSOLE] to Logger[com.alibaba.nacos.common.notify.NotifyCenter]
+12:04:04,676 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.sys.file.WatchFileCenter] to INFO
+12:04:04,676 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.sys.file.WatchFileCenter] onto the JUL framework
+12:04:04,676 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [CONSOLE] to Logger[com.alibaba.nacos.sys.file.WatchFileCenter]
+12:04:04,676 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.alibaba.nacos.common.executor.ThreadPoolManager] to INFO
+12:04:04,676 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[com.alibaba.nacos.common.executor.ThreadPoolManager] onto the JUL framework
+12:04:04,676 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [CONSOLE] to Logger[com.alibaba.nacos.common.executor.ThreadPoolManager]
+12:04:04,676 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+12:04:04,676 |-INFO in ch.qos.logback.classic.jul.LevelChangePropagator@6e1d8f9e - Propagating INFO level on Logger[ROOT] onto the JUL framework
+12:04:04,676 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [rootFile] to Logger[ROOT]
+12:04:04,676 |-INFO in c.q.l.core.rolling.helper.TimeBasedArchiveRemover - No removal attempts were made.
+12:04:04,676 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@3e34ace1 - End of configuration.
+12:04:04,676 |-INFO in org.springframework.boot.logging.logback.SpringBootJoranConfigurator@62fe6067 - Registering current configuration as safe fallback point
+
+
+         ,--.
+       ,--.'|
+   ,--,:  : |                                           Nacos Server 3.0.0
+,`--.'`|  ' :                       ,---.               Running in cluster mode, All function modules
+|   :  :  | |                      '   ,'\   .--.--.
+:   |   \ | :  ,--.--.     ,---.  /   /   | /  /    '   Pid: 7479
+|   : '  '; | /       \   /     \.   ; ,. :|  :  /`./
+'   ' ;.    ;.--.  .-. | /    / ''   | |: :|  :  ;_
+|   | | \   | \__\/: . ..    ' / '   | .; : \  \    `.      https://nacos.io
+'   : |  ; .' ," .--.; |'   ; :__|   :    |  `----.   \
+|   | '`--'  /  /  ,.  |'   | '.'|\   \  /  /  /`--'  /
+'   : |     ;  :   .'   \   :    : `----'  '--'.     /
+;   |.'     |  ,     .-./\   \  /            `--'---'
+'---'        `--`---'     `----'
+
+2025-05-12 12:04:04,735 INFO The server IP list of Nacos is []
+
+2025-05-12 12:04:05,736 INFO Nacos Server is starting...
+
+2025-05-12 12:04:06,046 WARN [WatchFileCenter] start close
+
+2025-05-12 12:04:06,046 WARN [WatchFileCenter] start to shutdown this watcher which is watch : /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/conf
+
+2025-05-12 12:04:06,046 WARN [WatchFileCenter] already closed
+
+2025-05-12 12:04:06,046 INFO [NotifyCenter] Start destroying Publisher
+
+2025-05-12 12:04:06,046 INFO [NotifyCenter] Completed destruction of Publisher
+
+2025-05-12 12:04:06,046 ERROR Startup errors : 
+
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'memoryMonitor' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-config-3.0.0.jar!/com/alibaba/nacos/config/server/monitor/MemoryMonitor.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'asyncNotifyService' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-config-3.0.0.jar!/com/alibaba/nacos/config/server/service/notify/AsyncNotifyService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'serverMemberManager' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-core-3.0.0.jar!/com/alibaba/nacos/core/cluster/ServerMemberManager.class]: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1381)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1155)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1121)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1056)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.builder.SpringApplicationBuilder.run(SpringApplicationBuilder.java:149)
+	at com.alibaba.nacos.bootstrap.NacosBootstrap.startCoreContext(NacosBootstrap.java:89)
+	at com.alibaba.nacos.bootstrap.NacosBootstrap.startWithConsole(NacosBootstrap.java:80)
+	at com.alibaba.nacos.bootstrap.NacosBootstrap.main(NacosBootstrap.java:53)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'asyncNotifyService' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-config-3.0.0.jar!/com/alibaba/nacos/config/server/service/notify/AsyncNotifyService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'serverMemberManager' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-core-3.0.0.jar!/com/alibaba/nacos/core/cluster/ServerMemberManager.class]: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1381)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1667)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1555)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 26 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'serverMemberManager' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-core-3.0.0.jar!/com/alibaba/nacos/core/cluster/ServerMemberManager.class]: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1343)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1228)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1667)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1555)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 40 common frames omitted
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+	at org.springframework.beans.BeanUtils.instantiateClass(BeanUtils.java:222)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:122)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1337)
+	... 52 common frames omitted
+Caused by: com.alibaba.nacos.api.exception.NacosException: java.net.UnknownHostException: jmenv.tbsite.net
+	at com.alibaba.nacos.core.cluster.lookup.AddressServerMemberLookup.run(AddressServerMemberLookup.java:151)
+	at com.alibaba.nacos.core.cluster.lookup.AddressServerMemberLookup.doStart(AddressServerMemberLookup.java:99)
+	at com.alibaba.nacos.core.cluster.lookup.AbstractMemberLookup.start(AbstractMemberLookup.java:58)
+	at com.alibaba.nacos.core.cluster.ServerMemberManager.initAndStartLookup(ServerMemberManager.java:234)
+	at com.alibaba.nacos.core.cluster.ServerMemberManager.init(ServerMemberManager.java:175)
+	at com.alibaba.nacos.core.cluster.ServerMemberManager.<init>(ServerMemberManager.java:153)
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.springframework.beans.BeanUtils.instantiateClass(BeanUtils.java:196)
+	... 54 common frames omitted
+Caused by: java.net.UnknownHostException: jmenv.tbsite.net
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:567)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:280)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:386)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:408)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1319)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1252)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1138)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1067)
+	at com.alibaba.nacos.common.http.client.request.JdkHttpClientRequest.execute(JdkHttpClientRequest.java:123)
+	at com.alibaba.nacos.common.http.client.NacosRestTemplate.execute(NacosRestTemplate.java:489)
+	at com.alibaba.nacos.common.http.client.NacosRestTemplate.get(NacosRestTemplate.java:73)
+	at com.alibaba.nacos.core.cluster.lookup.AddressServerMemberLookup.syncFromAddressUrl(AddressServerMemberLookup.java:174)
+	at com.alibaba.nacos.core.cluster.lookup.AddressServerMemberLookup.run(AddressServerMemberLookup.java:142)
+	... 63 common frames omitted
+2025-05-12 12:04:06,047 ERROR Nacos failed to start, please see /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/nacos.log for more details.
+
+2025-05-12 12:04:06,068 INFO [ThreadPoolManager] Start destroying ThreadPool
+
+2025-05-12 12:04:06,068 INFO [ThreadPoolManager] Completed destruction of ThreadPool
+

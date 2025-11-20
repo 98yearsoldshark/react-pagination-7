@@ -1,0 +1,97 @@
+const express = require('express');
+const router = express.Router();
+const fs = require('fs');
+const path = require('path');
+const mysql = require('mysql2');
+
+// 创建数据库连接池
+const pool = mysql.createPool({
+  host: '121.41.43.77',
+  port: 3307,
+  user: 'root',
+  password: '123456',
+  database: 'cxsj_0628_for_build',
+  waitForConnections: true,
+  connectionLimit: 10,
+  queueLimit: 0
+});
+
+// 从文件中获取正确答案
+const getCorrectAnswerFromFile = (questionPath) => {
+  try {
+    // 首先尝试从answer.txt文件中读取答案
+    const answerPath = path.join(__dirname, '..', questionPath, 'answer.txt');
+    if (fs.existsSync(answerPath)) {
+      const answer = fs.readFileSync(answerPath, 'utf8').trim();
+      return answer;
+    }
+    
+    // 如果answer.txt不存在，尝试从metadata.json文件中读取答案
+    const metadataPath = path.join(__dirname, '..', questionPath, 'metadata.json');
+    if (fs.existsSync(metadataPath)) {
+      const metadata = JSON.parse(fs.readFileSync(metadataPath, 'utf8'));
+      if (metadata.correct_answer) {
+        return metadata.correct_answer;
+      }
+    }
+    
+    // 如果都没有找到，返回默认答案A
+
+    return 'A';
+  } catch (error) {
+    console.error('Error reading correct answer:', error);
+    return 'A'; // 默认返回A
+  }
+};
+
+// 从数据库中获取LaTeX题目的正确答案
+const getCorrectAnswerFromDB = (questionId) => {
+  return new Promise((resolve, reject) => {
+    pool.query('SELECT correct_answer FROM latex_questions WHERE id = ?', [questionId], (err, results) => {
+      if (err) {
+        console.error('Error fetching correct answer from DB:', err);
+        reject(err);
+      } else if (results.length === 0) {
+        resolve('A'); // 默认返回A
+      } else {
+        resolve(results[0].correct_answer);
+      }
+    });
+  });
+};
+
+// 获取正确答案的路由
+router.get('/', async (req, res) => {
+  const { questionPath, questionId, questionType } = req.query;
+  
+  try {
+    let correctAnswer;
+    
+    // 根据题目类型获取正确答案
+    if (questionType === 'latex' && questionId) {
+      // 如果是LaTeX题目，从数据库获取答案
+      correctAnswer = await getCorrectAnswerFromDB(questionId);
+      console.log(`题号: ${questionId}`);
+
+    } else if (questionPath) {
+      // 如果是图片题目，从文件获取答案
+      correctAnswer = getCorrectAnswerFromFile(questionPath);
+      const questionNumber = questionPath.split(path.sep).pop();
+    console.log(`题号: ${questionNumber}`);
+
+    } else {
+      return res.status(400).json({ error: '缺少必要参数' });
+    }
+    
+    // 返回正确答案
+    res.json({ correctAnswer });
+    
+    // 在控制台打印正确答案
+    console.log('正确答案:', correctAnswer);
+  } catch (error) {
+    console.error('获取正确答案失败:', error);
+    res.status(500).json({ error: '获取正确答案失败' });
+  }
+});
+
+module.exports = router;

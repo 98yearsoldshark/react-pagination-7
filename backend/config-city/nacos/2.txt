@@ -1,0 +1,17 @@
+先进入bin
+cd /Users/zhangyansong/vsp/程序设计/尝试react分页3/backend/config-city/nacos/bin
+启动，单机模式
+sh startup.sh -m standalone
+
+关闭
+sh shutdown.sh
+
+
+
+.venvzhangyansong@MacBook-Air bin % sh startup.sh -m standalone
+
+The initial key used to generate JWT tokens (the original string must be over 32 characters and Base64 encoded).
+用于密码生成JWT Token的初始密钥（原串长度32位以上做Base64格式化）。
+`nacos.core.auth.plugin.nacos.token.secret.key` is missing, please set with Base64 string: 
+
+ThisIsMySuperSecureNacosSecretKeyForJwtTokenGeneration1234567890

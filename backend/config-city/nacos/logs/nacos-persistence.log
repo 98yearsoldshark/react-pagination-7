@@ -1,0 +1,2 @@
+2025-05-12 12:04:05,715 WARN [master-db] jdbc:mysql://121.41.43.77:3307/nacos_config?characterEncoding=utf8&connectTimeout=1000&socketTimeout=3000&autoReconnect=true&useUnicode=true&useSSL=false&serverTimezone=UTC
+

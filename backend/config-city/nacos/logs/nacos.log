@@ -1,0 +1,434 @@
+2025-05-12 12:04:04,735 INFO The server IP list of Nacos is []
+
+2025-05-12 12:04:04,737 INFO Starting NacosBootstrap v3.0.0 using Java 21.0.7 with PID 7479 (/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar started by zhangyansong in /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/bin)
+
+2025-05-12 12:04:04,738 INFO No active profile set, falling back to 1 default profile: "default"
+
+2025-05-12 12:04:04,791 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.config.server, filter com.alibaba.nacos.config.server.filter.ConfigEnabledFilter
+
+2025-05-12 12:04:04,792 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.naming, filter com.alibaba.nacos.naming.config.NamingEnabledFilter
+
+2025-05-12 12:04:04,792 INFO Load Nacos package exclude filter success, package prefix com.alibaba.nacos.istio, filter com.alibaba.nacos.istio.config.IstioEnabledFilter
+
+2025-05-12 12:04:04,860 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.bootstrap.NacosBootstrap to avoid duplicate scan
+
+2025-05-12 12:04:04,861 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.Nacos to avoid duplicate scan
+
+2025-05-12 12:04:04,861 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.console.NacosConsole to avoid duplicate scan
+
+2025-05-12 12:04:04,879 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.config.server.Config to avoid duplicate scan
+
+2025-05-12 12:04:04,927 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.naming.NamingApp to avoid duplicate scan
+
+2025-05-12 12:04:04,939 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.cmdb.CmdbApp to avoid duplicate scan
+
+2025-05-12 12:04:04,957 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.istio.IstioApp to avoid duplicate scan
+
+2025-05-12 12:04:04,957 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,957 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,957 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,957 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,957 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,958 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,959 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,960 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,961 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,961 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,961 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,961 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,961 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,961 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:04,961 WARN Istio module disabled because set nacos.extension.naming.istio.enabled as false
+
+2025-05-12 12:04:05,124 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.prometheus.PrometheusApp to avoid duplicate scan
+
+2025-05-12 12:04:05,125 INFO Skip @SpringBootApplication annotation for class com.alibaba.nacos.NacosServerWebApplication to avoid duplicate scan
+
+2025-05-12 12:04:05,551 INFO HikariPool-1 - Starting...
+
+2025-05-12 12:04:05,701 INFO HikariPool-1 - Start completed.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.ConfigInfoBetaMapperByMySql) datasource(mysql) tableName(config_info_beta) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.ConfigInfoMapperByMySql) datasource(mysql) tableName(config_info) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.ConfigInfoTagMapperByMySql) datasource(mysql) tableName(config_info_tag) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.ConfigInfoGrayMapperByMySql) datasource(mysql) tableName(config_info_gray) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.ConfigTagsRelationMapperByMySql) datasource(mysql) tableName(config_tags_relation) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.HistoryConfigInfoMapperByMySql) datasource(mysql) tableName(his_config_info) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.TenantInfoMapperByMySql) datasource(mysql) tableName(tenant_info) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.TenantCapacityMapperByMySql) datasource(mysql) tableName(tenant_capacity) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.GroupCapacityMapperByMysql) datasource(mysql) tableName(group_capacity) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.mysql.ConfigMigrateMapperByMysql) datasource(mysql) tableName(migrate_config) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.ConfigInfoBetaMapperByDerby) datasource(derby) tableName(config_info_beta) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.ConfigInfoMapperByDerby) datasource(derby) tableName(config_info) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.ConfigInfoTagMapperByDerby) datasource(derby) tableName(config_info_tag) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.ConfigInfoGrayMapperByDerby) datasource(derby) tableName(config_info_gray) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.ConfigInfoTagsRelationMapperByDerby) datasource(derby) tableName(config_tags_relation) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.HistoryConfigInfoMapperByDerby) datasource(derby) tableName(his_config_info) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.TenantInfoMapperByDerby) datasource(derby) tableName(tenant_info) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.TenantCapacityMapperByDerby) datasource(derby) tableName(tenant_capacity) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.GroupCapacityMapperByDerby) datasource(derby) tableName(group_capacity) successfully.
+
+2025-05-12 12:04:05,730 INFO [MapperManager] Load Mapper(class com.alibaba.nacos.plugin.datasource.impl.derby.ConfigMigrateMapperByDerby) datasource(derby) tableName(migrate_config) successfully.
+
+2025-05-12 12:04:05,736 INFO Nacos Server is starting...
+
+2025-05-12 12:04:05,775 INFO ConfigQueryHandlerChain has been initialized successfully with chain: nacos
+
+2025-05-12 12:04:05,903 INFO Nacos-related cluster resource initialization
+
+2025-05-12 12:04:05,905 INFO Load com.alibaba.nacos.core.ability.RemoteAbilityInitializer for ServerAbilityInitializer
+
+2025-05-12 12:04:05,905 INFO Load com.alibaba.nacos.naming.ability.NamingAbilityInitializer for ServerAbilityInitializer
+
+2025-05-12 12:04:05,907 INFO ServerListService address-server port:8080
+
+2025-05-12 12:04:05,907 INFO ADDRESS_SERVER_URL:http://jmenv.tbsite.net:8080/nacos/serverlist
+
+2025-05-12 12:04:06,043 WARN Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'memoryMonitor' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-config-3.0.0.jar!/com/alibaba/nacos/config/server/monitor/MemoryMonitor.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'asyncNotifyService' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-config-3.0.0.jar!/com/alibaba/nacos/config/server/service/notify/AsyncNotifyService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'serverMemberManager' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-core-3.0.0.jar!/com/alibaba/nacos/core/cluster/ServerMemberManager.class]: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+
+2025-05-12 12:04:06,046 WARN [WatchFileCenter] start close
+
+2025-05-12 12:04:06,046 WARN [WatchFileCenter] start to shutdown this watcher which is watch : /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/conf
+
+2025-05-12 12:04:06,046 WARN [WatchFileCenter] already closed
+
+2025-05-12 12:04:06,046 INFO [NotifyCenter] Start destroying Publisher
+
+2025-05-12 12:04:06,046 INFO [NotifyCenter] Completed destruction of Publisher
+
+2025-05-12 12:04:06,046 ERROR Startup errors : 
+
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'memoryMonitor' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-config-3.0.0.jar!/com/alibaba/nacos/config/server/monitor/MemoryMonitor.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'asyncNotifyService' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-config-3.0.0.jar!/com/alibaba/nacos/config/server/service/notify/AsyncNotifyService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'serverMemberManager' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-core-3.0.0.jar!/com/alibaba/nacos/core/cluster/ServerMemberManager.class]: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1381)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1155)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1121)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1056)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.builder.SpringApplicationBuilder.run(SpringApplicationBuilder.java:149)
+	at com.alibaba.nacos.bootstrap.NacosBootstrap.startCoreContext(NacosBootstrap.java:89)
+	at com.alibaba.nacos.bootstrap.NacosBootstrap.startWithConsole(NacosBootstrap.java:80)
+	at com.alibaba.nacos.bootstrap.NacosBootstrap.main(NacosBootstrap.java:53)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'asyncNotifyService' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-config-3.0.0.jar!/com/alibaba/nacos/config/server/service/notify/AsyncNotifyService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'serverMemberManager' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-core-3.0.0.jar!/com/alibaba/nacos/core/cluster/ServerMemberManager.class]: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1381)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1667)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1555)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 26 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'serverMemberManager' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-core-3.0.0.jar!/com/alibaba/nacos/core/cluster/ServerMemberManager.class]: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1343)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1228)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1667)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1555)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 40 common frames omitted
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+	at org.springframework.beans.BeanUtils.instantiateClass(BeanUtils.java:222)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:122)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1337)
+	... 52 common frames omitted
+Caused by: com.alibaba.nacos.api.exception.NacosException: java.net.UnknownHostException: jmenv.tbsite.net
+	at com.alibaba.nacos.core.cluster.lookup.AddressServerMemberLookup.run(AddressServerMemberLookup.java:151)
+	at com.alibaba.nacos.core.cluster.lookup.AddressServerMemberLookup.doStart(AddressServerMemberLookup.java:99)
+	at com.alibaba.nacos.core.cluster.lookup.AbstractMemberLookup.start(AbstractMemberLookup.java:58)
+	at com.alibaba.nacos.core.cluster.ServerMemberManager.initAndStartLookup(ServerMemberManager.java:234)
+	at com.alibaba.nacos.core.cluster.ServerMemberManager.init(ServerMemberManager.java:175)
+	at com.alibaba.nacos.core.cluster.ServerMemberManager.<init>(ServerMemberManager.java:153)
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.springframework.beans.BeanUtils.instantiateClass(BeanUtils.java:196)
+	... 54 common frames omitted
+Caused by: java.net.UnknownHostException: jmenv.tbsite.net
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:567)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:280)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:386)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:408)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1319)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1252)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1138)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1067)
+	at com.alibaba.nacos.common.http.client.request.JdkHttpClientRequest.execute(JdkHttpClientRequest.java:123)
+	at com.alibaba.nacos.common.http.client.NacosRestTemplate.execute(NacosRestTemplate.java:489)
+	at com.alibaba.nacos.common.http.client.NacosRestTemplate.get(NacosRestTemplate.java:73)
+	at com.alibaba.nacos.core.cluster.lookup.AddressServerMemberLookup.syncFromAddressUrl(AddressServerMemberLookup.java:174)
+	at com.alibaba.nacos.core.cluster.lookup.AddressServerMemberLookup.run(AddressServerMemberLookup.java:142)
+	... 63 common frames omitted
+2025-05-12 12:04:06,047 ERROR Nacos failed to start, please see /Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/logs/nacos.log for more details.
+
+2025-05-12 12:04:06,053 INFO 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+
+2025-05-12 12:04:06,066 ERROR Application run failed
+
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'memoryMonitor' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-config-3.0.0.jar!/com/alibaba/nacos/config/server/monitor/MemoryMonitor.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'asyncNotifyService' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-config-3.0.0.jar!/com/alibaba/nacos/config/server/service/notify/AsyncNotifyService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'serverMemberManager' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-core-3.0.0.jar!/com/alibaba/nacos/core/cluster/ServerMemberManager.class]: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1381)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1155)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1121)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1056)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.builder.SpringApplicationBuilder.run(SpringApplicationBuilder.java:149)
+	at com.alibaba.nacos.bootstrap.NacosBootstrap.startCoreContext(NacosBootstrap.java:89)
+	at com.alibaba.nacos.bootstrap.NacosBootstrap.startWithConsole(NacosBootstrap.java:80)
+	at com.alibaba.nacos.bootstrap.NacosBootstrap.main(NacosBootstrap.java:53)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:102)
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64)
+	at org.springframework.boot.loader.launch.PropertiesLauncher.main(PropertiesLauncher.java:580)
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'asyncNotifyService' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-config-3.0.0.jar!/com/alibaba/nacos/config/server/service/notify/AsyncNotifyService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'serverMemberManager' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-core-3.0.0.jar!/com/alibaba/nacos/core/cluster/ServerMemberManager.class]: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1381)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1218)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1667)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1555)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 26 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'serverMemberManager' defined in URL [jar:nested:/Users/zhangyansong/vsp/程序设计/尝试react分页6/backend/config-city/nacos/target/nacos-server.jar/!BOOT-INF/lib/nacos-core-3.0.0.jar!/com/alibaba/nacos/core/cluster/ServerMemberManager.class]: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1343)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1228)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1667)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1555)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791)
+	... 40 common frames omitted
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.alibaba.nacos.core.cluster.ServerMemberManager]: Constructor threw exception
+	at org.springframework.beans.BeanUtils.instantiateClass(BeanUtils.java:222)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:122)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1337)
+	... 52 common frames omitted
+Caused by: com.alibaba.nacos.api.exception.NacosException: java.net.UnknownHostException: jmenv.tbsite.net
+	at com.alibaba.nacos.core.cluster.lookup.AddressServerMemberLookup.run(AddressServerMemberLookup.java:151)
+	at com.alibaba.nacos.core.cluster.lookup.AddressServerMemberLookup.doStart(AddressServerMemberLookup.java:99)
+	at com.alibaba.nacos.core.cluster.lookup.AbstractMemberLookup.start(AbstractMemberLookup.java:58)
+	at com.alibaba.nacos.core.cluster.ServerMemberManager.initAndStartLookup(ServerMemberManager.java:234)
+	at com.alibaba.nacos.core.cluster.ServerMemberManager.init(ServerMemberManager.java:175)
+	at com.alibaba.nacos.core.cluster.ServerMemberManager.<init>(ServerMemberManager.java:153)
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.springframework.beans.BeanUtils.instantiateClass(BeanUtils.java:196)
+	... 54 common frames omitted
+Caused by: java.net.UnknownHostException: jmenv.tbsite.net
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:567)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:178)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:531)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:636)
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:280)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:386)
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:408)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1319)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1252)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1138)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1067)
+	at com.alibaba.nacos.common.http.client.request.JdkHttpClientRequest.execute(JdkHttpClientRequest.java:123)
+	at com.alibaba.nacos.common.http.client.NacosRestTemplate.execute(NacosRestTemplate.java:489)
+	at com.alibaba.nacos.common.http.client.NacosRestTemplate.get(NacosRestTemplate.java:73)
+	at com.alibaba.nacos.core.cluster.lookup.AddressServerMemberLookup.syncFromAddressUrl(AddressServerMemberLookup.java:174)
+	at com.alibaba.nacos.core.cluster.lookup.AddressServerMemberLookup.run(AddressServerMemberLookup.java:142)
+	... 63 common frames omitted
+2025-05-12 12:04:06,068 INFO [HttpClientBeanHolder] Start destroying common HttpClient
+
+2025-05-12 12:04:06,068 INFO [ThreadPoolManager] Start destroying ThreadPool
+
+2025-05-12 12:04:06,068 INFO [ThreadPoolManager] Completed destruction of ThreadPool
+
